@@ -1,0 +1,496 @@
+{
+  "preparacion_eda": {
+    "n_egresados": 800,
+    "n_ofertas": 1500,
+    "tasa_empleo_general": 0.7712,
+    "tasa_empleo_afin_6m": 0.4462,
+    "por_carrera": {
+      "Ingeniería Industrial": {
+        "n": 434,
+        "tasa_empleo_general": 0.7327,
+        "tasa_empleo_afin_6m": 0.3456,
+        "mediana_meses_hasta_empleo": 5.0,
+        "mediana_salario": 3360.0
+      },
+      "Ingeniería de Sistemas": {
+        "n": 366,
+        "tasa_empleo_general": 0.8169,
+        "tasa_empleo_afin_6m": 0.5656,
+        "mediana_meses_hasta_empleo": 5.0,
+        "mediana_salario": 3950.0
+      }
+    },
+    "salario_max": 6610.0,
+    "salario_min_jornada_completa": 1970.0,
+    "empleabilidad_por_ingles": {
+      "Avanzado": 0.6082,
+      "Básico": 0.3274,
+      "Intermedio": 0.4433
+    },
+    "empleabilidad_por_practicas": {
+      "0": 0.2798,
+      "1": 0.4262,
+      "2": 0.5636,
+      "3": 0.7586
+    },
+    "bitacora_limpieza": [
+      "duplicados eliminados: 16",
+      "carreras normalizadas: 24",
+      "nulos imputados: nivel_ingles=25 (moda), promedio=16 (mediana por carrera)",
+      "sueldos con un cero de más corregidos (/10): 8",
+      "sueldos de jornada completa < RMV (S/ 1,230) marcados como no válidos: 11"
+    ]
+  },
+  "brecha_competencias": {
+    "Ingeniería Industrial": {
+      "n_avisos": 836,
+      "tabla": [
+        {
+          "competencia": "Power BI",
+          "demanda": 0.4916,
+          "oferta": 0.182,
+          "brecha_pp": 30.9599,
+          "lift_empleabilidad_pp": 21.1945,
+          "n_con_competencia": 79
+        },
+        {
+          "competencia": "Inglés avanzado",
+          "demanda": 0.4354,
+          "oferta": 0.235,
+          "brecha_pp": 20.0384,
+          "lift_empleabilidad_pp": 17.6175,
+          "n_con_competencia": 102
+        },
+        {
+          "competencia": "SQL",
+          "demanda": 0.4821,
+          "oferta": 0.3157,
+          "brecha_pp": 16.6389,
+          "lift_empleabilidad_pp": 17.7591,
+          "n_con_competencia": 137
+        },
+        {
+          "competencia": "Python",
+          "demanda": 0.305,
+          "oferta": 0.1429,
+          "brecha_pp": 16.2167,
+          "lift_empleabilidad_pp": 19.8925,
+          "n_con_competencia": 62
+        },
+        {
+          "competencia": "SAP",
+          "demanda": 0.2751,
+          "oferta": 0.1382,
+          "brecha_pp": 13.6871,
+          "lift_empleabilidad_pp": -1.426,
+          "n_con_competencia": 60
+        },
+        {
+          "competencia": "Excel avanzado",
+          "demanda": 0.6543,
+          "oferta": 0.5415,
+          "brecha_pp": 11.2832,
+          "lift_empleabilidad_pp": 1.6508,
+          "n_con_competencia": 235
+        },
+        {
+          "competencia": "Cloud (AWS/Azure)",
+          "demanda": 0.1112,
+          "oferta": 0.0161,
+          "brecha_pp": 9.5115,
+          "lift_empleabilidad_pp": null,
+          "n_con_competencia": 7
+        },
+        {
+          "competencia": "Machine Learning",
+          "demanda": 0.1041,
+          "oferta": 0.0507,
+          "brecha_pp": 5.3376,
+          "lift_empleabilidad_pp": 6.6858,
+          "n_con_competencia": 22
+        },
+        {
+          "competencia": "Desarrollo web",
+          "demanda": 0.0801,
+          "oferta": 0.0392,
+          "brecha_pp": 4.0973,
+          "lift_empleabilidad_pp": -17.6047,
+          "n_con_competencia": 17
+        },
+        {
+          "competencia": "Scrum/Agile",
+          "demanda": 0.2392,
+          "oferta": 0.2051,
+          "brecha_pp": 3.4165,
+          "lift_empleabilidad_pp": 3.1656,
+          "n_con_competencia": 89
+        },
+        {
+          "competencia": "Análisis de procesos (BPM)",
+          "demanda": 0.3481,
+          "oferta": 0.3272,
+          "brecha_pp": 2.0897,
+          "lift_empleabilidad_pp": 5.1515,
+          "n_con_competencia": 142
+        },
+        {
+          "competencia": "Lean Six Sigma",
+          "demanda": 0.2763,
+          "oferta": 0.2581,
+          "brecha_pp": 1.8251,
+          "lift_empleabilidad_pp": -0.854,
+          "n_con_competencia": 112
+        },
+        {
+          "competencia": "Ciberseguridad",
+          "demanda": 0.0562,
+          "oferta": 0.0415,
+          "brecha_pp": 1.4745,
+          "lift_empleabilidad_pp": -1.2821,
+          "n_con_competencia": 18
+        },
+        {
+          "competencia": "Gestión de proyectos",
+          "demanda": 0.3612,
+          "oferta": 0.3641,
+          "brecha_pp": -0.2811,
+          "lift_empleabilidad_pp": 3.3755,
+          "n_con_competencia": 158
+        },
+        {
+          "competencia": "Comunicación efectiva",
+          "demanda": 0.5156,
+          "oferta": 0.5392,
+          "brecha_pp": -2.362,
+          "lift_empleabilidad_pp": 1.9701,
+          "n_con_competencia": 234
+        }
+      ]
+    },
+    "Ingeniería de Sistemas": {
+      "n_avisos": 973,
+      "tabla": [
+        {
+          "competencia": "Power BI",
+          "demanda": 0.5026,
+          "oferta": 0.2705,
+          "brecha_pp": 23.2078,
+          "lift_empleabilidad_pp": 20.7808,
+          "n_con_competencia": 99
+        },
+        {
+          "competencia": "Inglés avanzado",
+          "demanda": 0.4368,
+          "oferta": 0.2104,
+          "brecha_pp": 22.6411,
+          "lift_empleabilidad_pp": 25.4123,
+          "n_con_competencia": 77
+        },
+        {
+          "competencia": "Cloud (AWS/Azure)",
+          "demanda": 0.3268,
+          "oferta": 0.1694,
+          "brecha_pp": 15.7425,
+          "lift_empleabilidad_pp": 23.1749,
+          "n_con_competencia": 62
+        },
+        {
+          "competencia": "Excel avanzado",
+          "demanda": 0.4892,
+          "oferta": 0.3552,
+          "brecha_pp": 13.4017,
+          "lift_empleabilidad_pp": 6.5319,
+          "n_con_competencia": 130
+        },
+        {
+          "competencia": "Scrum/Agile",
+          "demanda": 0.444,
+          "oferta": 0.3552,
+          "brecha_pp": 8.8796,
+          "lift_empleabilidad_pp": 5.339,
+          "n_con_competencia": 130
+        },
+        {
+          "competencia": "SAP",
+          "demanda": 0.111,
+          "oferta": 0.0355,
+          "brecha_pp": 7.5478,
+          "lift_empleabilidad_pp": null,
+          "n_con_competencia": 13
+        },
+        {
+          "competencia": "Comunicación efectiva",
+          "demanda": 0.4491,
+          "oferta": 0.3907,
+          "brecha_pp": 5.8416,
+          "lift_empleabilidad_pp": 0.1411,
+          "n_con_competencia": 143
+        },
+        {
+          "competencia": "Gestión de proyectos",
+          "demanda": 0.3135,
+          "oferta": 0.2623,
+          "brecha_pp": 5.1168,
+          "lift_empleabilidad_pp": -1.8287,
+          "n_con_competencia": 96
+        },
+        {
+          "competencia": "Machine Learning",
+          "demanda": 0.2138,
+          "oferta": 0.1749,
+          "brecha_pp": 3.8908,
+          "lift_empleabilidad_pp": 10.9892,
+          "n_con_competencia": 64
+        },
+        {
+          "competencia": "Análisis de procesos (BPM)",
+          "demanda": 0.2446,
+          "oferta": 0.2077,
+          "brecha_pp": 3.6954,
+          "lift_empleabilidad_pp": -3.294,
+          "n_con_competencia": 76
+        },
+        {
+          "competencia": "Lean Six Sigma",
+          "demanda": 0.0719,
+          "oferta": 0.0383,
+          "brecha_pp": 3.3691,
+          "lift_empleabilidad_pp": null,
+          "n_con_competencia": 14
+        },
+        {
+          "competencia": "Ciberseguridad",
+          "demanda": 0.1706,
+          "oferta": 0.1475,
+          "brecha_pp": 2.3065,
+          "lift_empleabilidad_pp": -3.3476,
+          "n_con_competencia": 54
+        },
+        {
+          "competencia": "Python",
+          "demanda": 0.5478,
+          "oferta": 0.5301,
+          "brecha_pp": 1.7736,
+          "lift_empleabilidad_pp": 4.6931,
+          "n_con_competencia": 194
+        },
+        {
+          "competencia": "SQL",
+          "demanda": 0.7081,
+          "oferta": 0.7705,
+          "brecha_pp": -6.2373,
+          "lift_empleabilidad_pp": 14.691,
+          "n_con_competencia": 282
+        },
+        {
+          "competencia": "Desarrollo web",
+          "demanda": 0.2734,
+          "oferta": 0.4563,
+          "brecha_pp": -18.2903,
+          "lift_empleabilidad_pp": 5.0101,
+          "n_con_competencia": 167
+        }
+      ]
+    }
+  },
+  "modelado": {
+    "n_train": 600,
+    "n_test": 200,
+    "prevalencia_objetivo": 0.4462,
+    "variables": [
+      "es_sistemas",
+      "promedio_ponderado",
+      "tercio_superior",
+      "n_practicas",
+      "meses_practica",
+      "ingles_ord",
+      "n_certificaciones",
+      "n_competencias",
+      "comp_SQL",
+      "comp_Python",
+      "comp_Excel avanzado",
+      "comp_Power BI",
+      "comp_Cloud (AWS/Azure)",
+      "comp_Machine Learning",
+      "comp_Scrum/Agile",
+      "comp_Gestión de proyectos",
+      "comp_SAP",
+      "comp_Lean Six Sigma",
+      "comp_Análisis de procesos (BPM)",
+      "comp_Ciberseguridad",
+      "comp_Desarrollo web",
+      "comp_Comunicación efectiva"
+    ],
+    "tabla": [
+      {
+        "modelo": "Línea base (Dummy)",
+        "auc_cv_media": 0.5,
+        "auc_cv_std": 0.0,
+        "auc_test": 0.5,
+        "accuracy": 0.555,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "brier": 0.247
+      },
+      {
+        "modelo": "Regresión Logística",
+        "auc_cv_media": 0.786,
+        "auc_cv_std": 0.0404,
+        "auc_test": 0.7536,
+        "accuracy": 0.665,
+        "precision": 0.631,
+        "recall": 0.5955,
+        "f1": 0.6127,
+        "brier": 0.202
+      },
+      {
+        "modelo": "Random Forest",
+        "auc_cv_media": 0.766,
+        "auc_cv_std": 0.0538,
+        "auc_test": 0.7672,
+        "accuracy": 0.69,
+        "precision": 0.6627,
+        "recall": 0.618,
+        "f1": 0.6395,
+        "brier": 0.1969
+      },
+      {
+        "modelo": "Gradient Boosting",
+        "auc_cv_media": 0.7617,
+        "auc_cv_std": 0.0619,
+        "auc_test": 0.7571,
+        "accuracy": 0.695,
+        "precision": 0.6591,
+        "recall": 0.6517,
+        "f1": 0.6554,
+        "brier": 0.2005
+      }
+    ],
+    "mejor_modelo": "Regresión Logística",
+    "validacion_cruzada": "5 pliegues"
+  },
+  "evaluacion_despliegue_monitoreo": {
+    "mejor_modelo": "Regresión Logística",
+    "matriz_confusion": [
+      [
+        80,
+        31
+      ],
+      [
+        36,
+        53
+      ]
+    ],
+    "importancia_permutacion": [
+      {
+        "variable": "n_practicas",
+        "importancia": 0.0802,
+        "std": 0.0176
+      },
+      {
+        "variable": "ingles_ord",
+        "importancia": 0.0379,
+        "std": 0.013
+      },
+      {
+        "variable": "promedio_ponderado",
+        "importancia": 0.0215,
+        "std": 0.0122
+      },
+      {
+        "variable": "n_competencias",
+        "importancia": 0.0203,
+        "std": 0.0133
+      },
+      {
+        "variable": "comp_Power BI",
+        "importancia": 0.0198,
+        "std": 0.0089
+      },
+      {
+        "variable": "comp_SQL",
+        "importancia": 0.0167,
+        "std": 0.0077
+      },
+      {
+        "variable": "n_certificaciones",
+        "importancia": 0.015,
+        "std": 0.0066
+      },
+      {
+        "variable": "es_sistemas",
+        "importancia": 0.0093,
+        "std": 0.0041
+      },
+      {
+        "variable": "comp_SAP",
+        "importancia": 0.005,
+        "std": 0.0061
+      },
+      {
+        "variable": "comp_Python",
+        "importancia": 0.0049,
+        "std": 0.0029
+      }
+    ],
+    "equidad_tasa_positiva_por_sexo": {
+      "F": 0.4416,
+      "M": 0.4065
+    },
+    "equidad_ratio_paridad": 0.9206,
+    "modelo_guardado": "salidas/modelo_empleabilidad.joblib",
+    "simulacion_perfil": {
+      "prob_sin_power_bi": 0.7796,
+      "prob_con_power_bi": 0.9128
+    },
+    "psi_cohortes": {
+      "promedio_ponderado": 0.0353,
+      "n_practicas": 0.0197,
+      "ingles_ord": 0.0276,
+      "n_certificaciones": 0.0548,
+      "n_competencias": 0.0546
+    },
+    "auc_por_cohorte_test": {
+      "2020-2023": 0.7977,
+      "2024-2025": 0.6864
+    }
+  },
+  "guardas_camel": {
+    "role_flipping_detectado": 0,
+    "mensajes_repetidos": 0,
+    "agradecimientos_en_bucle": 0,
+    "intervenciones_grounding": 1,
+    "correcciones_solicitadas": 2,
+    "formato_camel_corregido": 0
+  },
+  "prueba_guardas": {
+    "casos": 3,
+    "detectados": 3
+  },
+  "n_mensajes": 22,
+  "secuencia_turnos": [
+    "Usuario",
+    "TaskSpecifierAgent",
+    "Usuario",
+    "CoordinatorAgent",
+    "DataAnalystAgent",
+    "ValidationAgent",
+    "DataAnalystAgent",
+    "ValidationAgent",
+    "GroundingAgent",
+    "DataAnalystAgent",
+    "ValidationAgent",
+    "CoordinatorAgent",
+    "DataAnalystAgent",
+    "ValidationAgent",
+    "CoordinatorAgent",
+    "DataAnalystAgent",
+    "ValidationAgent",
+    "CoordinatorAgent",
+    "DataAnalystAgent",
+    "ValidationAgent",
+    "CoordinatorAgent",
+    "ReportGeneratorAgent"
+  ]
+}

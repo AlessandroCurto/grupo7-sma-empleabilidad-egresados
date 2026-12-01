@@ -1,0 +1,817 @@
+﻿id_egresado,carrera,anio_egreso,sexo,promedio_ponderado,n_practicas,meses_practica,nivel_ingles,n_certificaciones,competencias,satisfaccion_formacion,empleado,empleado_afin_6m,meses_hasta_empleo,jornada,sector,salario_mensual
+E0001,Ingeniería de Sistemas,2024,M,14.05,2,10.0,Intermedio,1,SQL;Python;Desarrollo web,5,1,1,1.0,Completa,Tecnología,4830.0
+E0002,Ingeniería Industrial,2022,F,14.01,2,6.0,Intermedio,1,Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,5.0,Completa,Consultoría,3670.0
+E0003,Ingeniería de Sistemas,2025,M,13.15,0,0.0,Intermedio,0,Machine Learning;Desarrollo web;Comunicación efectiva,4,1,0,5.0,Completa,Tecnología,2370.0
+E0004,Ingeniería de Sistemas,2023,M,13.46,1,3.0,Intermedio,3,SQL,4,1,1,6.0,Parcial,Sector público,1880.0
+E0005,Ingeniería Industrial,2021,F,11.66,0,0.0,Avanzado,2,SQL;Python;Excel avanzado;Inglés avanzado;Scrum/Agile;Lean Six Sigma,5,0,0,,,,
+E0006,Ingeniería de Sistemas,2021,F,10.5,0,0.0,,2,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos,4,0,0,,,,
+E0007,Ingeniería de Sistemas,2024,M,13.4,1,3.0,Intermedio,1,Python;Excel avanzado;Desarrollo web,2,1,1,2.0,Completa,Manufactura,4260.0
+E0008,Ingeniería de Sistemas,2021,F,13.62,1,3.0,,1,SQL;Python;Machine Learning,5,1,1,1.0,Completa,Consultoría,3450.0
+E0009,Ingeniería Industrial,2023,M,14.77,3,15.0,Intermedio,0,SQL;Análisis de procesos (BPM),4,1,1,5.0,Completa,Manufactura,3510.0
+E0010,Ingeniería Industrial,2025,M,15.24,0,0.0,Avanzado,1,Excel avanzado;Inglés avanzado;SAP;Comunicación efectiva,3,1,0,5.0,Completa,Manufactura,3050.0
+E0011,Ingeniería Industrial,2020,F,15.24,1,3.0,Intermedio,1,Excel avanzado;Power BI;Gestión de proyectos,2,0,0,,,,
+E0012,Ingeniería de Sistemas,2020,M,11.9,4,16.0,Básico,2,SQL;Python;Power BI;Análisis de procesos (BPM),4,1,1,2.0,Completa,Banca y finanzas,3820.0
+E0013,Ingeniería de Sistemas,2025,M,12.74,0,0.0,Intermedio,0,SQL;Power BI;Gestión de proyectos;Ciberseguridad;Comunicación efectiva,3,1,1,5.0,Completa,Retail,3800.0
+E0014,Ingeniería de Sistemas,2023,M,13.82,1,3.0,Avanzado,2,SQL;Excel avanzado;Inglés avanzado,4,0,0,,,,
+E0015,Ingeniería Industrial,2021,M,16.49,1,2.0,Básico,0,SQL;Gestión de proyectos;SAP;Lean Six Sigma,4,1,1,1.0,Completa,Consultoría,2420.0
+E0016,Ingeniería Industrial,2025,F,15.12,1,3.0,Avanzado,1,SQL;Excel avanzado;Power BI;Inglés avanzado;Comunicación efectiva,3,1,1,0.0,Completa,Banca y finanzas,4640.0
+E0017,Ingeniería de Sistemas,2025,F,14.66,0,0.0,Básico,2,SQL;Python;Desarrollo web;Comunicación efectiva,2,1,0,13.0,Completa,Tecnología,4890.0
+E0018,Ingeniería Industrial,2023,M,12.7,0,0.0,Intermedio,1,Python;Excel avanzado;Desarrollo web,4,1,0,9.0,Completa,Tecnología,3170.0
+E0019,Ingeniería de Sistemas,2024,M,12.05,1,4.0,Intermedio,1,SQL;Excel avanzado;Cloud (AWS/Azure);Desarrollo web,3,1,1,5.0,Completa,Minería,4240.0
+E0020,Ingeniería de Sistemas,2022,F,14.23,1,5.0,Básico,1,Python;Power BI;Scrum/Agile,4,1,1,2.0,Completa,Tecnología,4080.0
+E0021,Ingeniería de Sistemas,2020,F,11.77,0,0.0,Intermedio,3,SQL;Python;Excel avanzado;Power BI;Ciberseguridad;Desarrollo web;Comunicación efectiva,2,0,0,,,,
+E0022,Ingeniería Industrial,2023,M,12.89,0,0.0,Avanzado,2,Inglés avanzado;Gestión de proyectos,3,0,0,,,,
+E0023,Ingeniería de Sistemas,2022,M,13.05,2,11.0,Intermedio,3,SAP;Ciberseguridad;Comunicación efectiva,4,1,0,4.0,Completa,Tecnología,2990.0
+E0024,Ingeniería de Sistemas,2024,F,15.27,3,13.0,Avanzado,0,SQL;Inglés avanzado;Machine Learning;Scrum/Agile;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,4,1,1,5.0,Completa,Consultoría,5530.0
+E0025,Ingeniería de Sistemas,2025,M,12.74,2,7.0,Básico,3,Python;Excel avanzado;Cloud (AWS/Azure);Análisis de procesos (BPM);Comunicación efectiva,3,1,1,3.0,Completa,Banca y finanzas,2840.0
+E0026,Ingeniería Industrial,2020,M,10.5,1,4.0,Básico,1,Comunicación efectiva,2,1,0,10.0,Completa,Banca y finanzas,3150.0
+E0027,Ingeniería Industrial,2023,M,13.86,0,0.0,Intermedio,1,Excel avanzado;Gestión de proyectos;Comunicación efectiva,3,1,0,5.0,Completa,Banca y finanzas,3060.0
+E0028,Ingeniería Industrial,2021,F,12.29,1,5.0,Avanzado,0,Inglés avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,5.0,Parcial,Retail,1870.0
+E0029,Ingeniería Industrial,2025,F,13.26,0,0.0,Avanzado,0,Inglés avanzado;Gestión de proyectos;Comunicación efectiva,4,0,0,,,,
+E0030,Ingeniería de Sistemas,2021,M,13.09,0,0.0,Básico,0,SQL;Power BI;Machine Learning;Scrum/Agile,3,1,1,5.0,Completa,Tecnología,5030.0
+E0031,Ingeniería de Sistemas,2024,M,12.84,0,0.0,Básico,4,Python;Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos;Ciberseguridad;Desarrollo web;Comunicación efectiva,4,1,0,11.0,Completa,Banca y finanzas,3840.0
+E0032,Ingeniería de Sistemas,2023,M,14.23,2,6.0,Básico,2,Python;Power BI;Scrum/Agile;Desarrollo web;Comunicación efectiva,5,1,1,2.0,Completa,Manufactura,3770.0
+E0033,Ingeniería Industrial,2022,M,11.21,0,0.0,Básico,3,Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0034,Ingeniería Industrial,2024,M,12.53,1,3.0,Intermedio,2,Excel avanzado;Power BI,2,0,0,,,,
+E0035,Ingeniería Industrial,2024,M,14.09,2,7.0,Intermedio,1,Gestión de proyectos,4,0,0,,,,
+E0036,Ingeniería Industrial,2023,M,12.4,3,14.0,Básico,3,Excel avanzado;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,2.0,Parcial,Sector público,1420.0
+E0037,ing. sistemas ,2024,M,11.11,1,3.0,Intermedio,2,SQL;Python;Excel avanzado;Power BI,2,0,0,,,,
+E0038,Ingeniería Industrial,2025,M,14.07,1,6.0,Intermedio,1,SQL;Power BI;Análisis de procesos (BPM),3,1,1,0.0,Completa,Retail,4240.0
+E0039,Ingeniería Industrial,2022,F,14.66,0,0.0,Intermedio,1,SQL;Excel avanzado;Scrum/Agile;Lean Six Sigma,3,1,0,6.0,Completa,Minería,4470.0
+E0040,Ingeniería de Sistemas,2023,M,13.14,2,4.0,Intermedio,2,SQL;Python;Scrum/Agile;Desarrollo web,3,1,1,5.0,Parcial,Minería,2370.0
+E0041,Ingeniería Industrial,2020,M,10.65,0,0.0,Básico,3,Excel avanzado;Scrum/Agile;SAP;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0042,Ingeniería de Sistemas,2024,F,14.12,0,0.0,Intermedio,2,SQL;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0043,Ingeniería de Sistemas,2023,M,11.04,1,3.0,Intermedio,4,SQL;Python;Power BI;Desarrollo web;Comunicación efectiva,3,1,1,4.0,Completa,Manufactura,4530.0
+E0044,Ingeniería Industrial,2022,F,13.6,3,13.0,Intermedio,0,Excel avanzado;Lean Six Sigma;Comunicación efectiva,5,0,0,,,,
+E0045,Ingeniería de Sistemas,2020,F,12.05,0,0.0,Intermedio,3,SQL;Python;Análisis de procesos (BPM),3,0,0,,,,
+E0046,Ingeniería de Sistemas,2025,M,11.69,0,0.0,Intermedio,1,SQL;Python;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,3,1,0,9.0,Completa,Tecnología,3860.0
+E0047,Ingeniería Industrial,2022,F,12.63,1,4.0,Intermedio,2,Comunicación efectiva,3,0,0,,,,
+E0048,Ingeniería Industrial,2024,M,12.96,0,0.0,Intermedio,2,Excel avanzado;SAP,2,1,0,12.0,Completa,Manufactura,28200.0
+E0049,Ingeniería de Sistemas,2021,M,12.36,1,4.0,Intermedio,2,SQL;Python;Machine Learning;Scrum/Agile,4,0,0,,,,
+E0050,Ingeniería Industrial,2025,M,13.97,2,6.0,Intermedio,2,SQL;Python;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,1.0,Completa,Banca y finanzas,3550.0
+E0051,Ingeniería Industrial,2021,F,12.62,2,9.0,Intermedio,0,Excel avanzado,4,1,1,1.0,Completa,Tecnología,3390.0
+E0052,Ingeniería Industrial,2021,F,14.47,2,10.0,Intermedio,2,SQL;Python;Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,4,0,0,,,,
+E0053,Ingeniería de Sistemas,2025,F,13.57,1,3.0,Básico,5,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,3,0,0,,,,
+E0054,Ingeniería de Sistemas,2025,F,12.29,0,0.0,Intermedio,1,SQL;Python;Scrum/Agile;Análisis de procesos (BPM);Desarrollo web,3,1,0,4.0,Completa,Banca y finanzas,3320.0
+E0055,Ingeniería de Sistemas,2021,M,12.07,0,0.0,Básico,1,SQL;Python;Excel avanzado;Comunicación efectiva,4,0,0,,,,
+E0056,Ingeniería de Sistemas,2023,M,11.06,1,5.0,Intermedio,1,,5,1,0,8.0,Completa,Retail,2660.0
+E0057,Ingeniería Industrial,2024,F,13.58,2,9.0,Intermedio,0,SQL;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,5,1,0,12.0,Completa,Tecnología,3060.0
+E0058,Ingeniería de Sistemas,2025,M,,1,5.0,Intermedio,2,Scrum/Agile;Desarrollo web,4,1,0,15.0,Completa,Manufactura,3180.0
+E0059,Ingeniería Industrial,2022,M,10.5,1,4.0,Básico,4,Excel avanzado;Gestión de proyectos;Ciberseguridad;Comunicación efectiva,3,1,0,6.0,Completa,Banca y finanzas,3180.0
+E0060,Ingeniería Industrial,2023,F,12.5,0,0.0,Básico,1,Excel avanzado;Análisis de procesos (BPM),4,1,0,13.0,Completa,Manufactura,2740.0
+E0061,Ingeniería de Sistemas,2024,F,12.03,2,8.0,Básico,2,SQL;Comunicación efectiva,3,1,0,6.0,Completa,Consultoría,3340.0
+E0062,Ingeniería Industrial,2024,M,15.25,2,6.0,Intermedio,1,SQL;Ciberseguridad,2,1,1,0.0,Completa,Tecnología,4030.0
+E0063,Ingeniería de Sistemas,2024,M,10.99,0,0.0,Intermedio,0,SAP;Desarrollo web;Comunicación efectiva,2,1,0,5.0,Completa,Manufactura,4090.0
+E0064,Ingeniería de Sistemas,2023,F,11.33,0,0.0,Intermedio,0,SQL;Python;Cloud (AWS/Azure);Desarrollo web,3,1,1,0.0,Completa,Banca y finanzas,3010.0
+E0065,Ingeniería de Sistemas,2020,M,14.64,0,0.0,Intermedio,0,SQL;Python;Cloud (AWS/Azure);Gestión de proyectos,3,1,0,9.0,Completa,Manufactura,3010.0
+E0066,Ingeniería de Sistemas,2025,M,14.96,1,4.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Scrum/Agile;Desarrollo web,2,1,1,0.0,Completa,Tecnología,5190.0
+E0067,Ingeniería de Sistemas,2025,M,12.23,1,4.0,Básico,2,SQL;Python;Power BI;Cloud (AWS/Azure);Desarrollo web;Comunicación efectiva,3,1,1,6.0,Completa,Consultoría,4270.0
+E0068,Ingeniería Industrial,2024,F,12.38,2,9.0,Básico,1,Python;Excel avanzado,3,1,1,0.0,Completa,Manufactura,4020.0
+E0069,Ingeniería Industrial,2020,F,14.0,1,4.0,Básico,1,Excel avanzado,2,1,1,4.0,Completa,Tecnología,2470.0
+E0070,Ingeniería Industrial,2021,M,10.5,2,11.0,Básico,2,SQL;Excel avanzado;Scrum/Agile;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,3,1,1,2.0,Completa,Consultoría,3500.0
+E0071,Ingeniería Industrial,2024,F,10.78,1,5.0,Avanzado,3,Excel avanzado;Inglés avanzado;Gestión de proyectos,3,0,0,,,,
+E0072,INGENIERIA INDUSTRIAL,2020,M,12.84,1,6.0,Avanzado,0,Inglés avanzado;Scrum/Agile,3,0,0,,,,
+E0073,Ingeniería de Sistemas,2025,M,15.21,2,9.0,Avanzado,3,SQL;Python;Excel avanzado;Inglés avanzado;Scrum/Agile;Ciberseguridad;Desarrollo web,4,1,1,0.0,Completa,Manufactura,4950.0
+E0074,Ingeniería Industrial,2022,F,12.63,1,5.0,Básico,3,Excel avanzado;Gestión de proyectos;Comunicación efectiva,2,0,0,,,,
+E0075,Ingeniería Industrial,2024,M,13.33,1,4.0,Avanzado,1,Excel avanzado;Power BI;Inglés avanzado;Scrum/Agile;SAP;Análisis de procesos (BPM);Comunicación efectiva,2,1,1,6.0,Completa,Banca y finanzas,4530.0
+E0076,Ingeniería Industrial,2025,M,14.67,0,0.0,Intermedio,3,Python;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,4.0,Completa,Tecnología,4340.0
+E0077,Ingeniería Industrial,2022,M,15.94,3,10.0,,1,Scrum/Agile;Análisis de procesos (BPM),3,1,0,14.0,Completa,Consultoría,4300.0
+E0078,Ingeniería de Sistemas,2022,M,12.45,3,13.0,Avanzado,2,SQL;Inglés avanzado;Scrum/Agile;SAP,4,1,1,0.0,Parcial,Consultoría,1880.0
+E0079,Ingeniería de Sistemas,2024,M,13.18,3,6.0,Intermedio,1,Gestión de proyectos,3,1,1,3.0,Completa,Tecnología,3940.0
+E0080,Ingeniería de Sistemas,2023,M,15.57,0,0.0,Avanzado,1,SQL;Inglés avanzado;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,6.0,Completa,Tecnología,5300.0
+E0081,Ingeniería de Sistemas,2022,M,11.22,0,0.0,Intermedio,2,SQL;Python;Scrum/Agile;Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Retail,4830.0
+E0082,Ingeniería Industrial,2024,M,14.54,2,4.0,Intermedio,3,SQL;Excel avanzado;Gestión de proyectos;Comunicación efectiva,3,1,1,6.0,Completa,Tecnología,3660.0
+E0083,Ingeniería de Sistemas,2025,M,11.88,2,8.0,Básico,2,Excel avanzado;Machine Learning,5,0,0,,,,
+E0084,Ingeniería Industrial,2023,F,13.33,0,0.0,,3,Excel avanzado;Análisis de procesos (BPM),3,1,0,4.0,Completa,Minería,21200.0
+E0085,Ingeniería Industrial,2021,F,12.88,2,6.0,Intermedio,1,Python;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,0.0,Completa,Tecnología,39300.0
+E0086,Ingeniería Industrial,2022,F,11.95,4,22.0,Avanzado,2,Excel avanzado;Inglés avanzado;Comunicación efectiva,5,0,0,,,,
+E0087,Ingeniería de Sistemas,2022,M,11.92,1,3.0,Intermedio,3,SQL;Python;Excel avanzado;Power BI;Machine Learning;Scrum/Agile;Comunicación efectiva,3,1,1,6.0,Completa,Tecnología,5010.0
+E0088,Ingeniería Industrial,2021,M,13.56,1,6.0,Intermedio,3,SQL;Gestión de proyectos;Análisis de procesos (BPM),4,1,1,1.0,Completa,Retail,3130.0
+E0089,Ingeniería Industrial,2021,M,14.49,1,5.0,Básico,1,Excel avanzado;Power BI;Scrum/Agile;SAP;Lean Six Sigma;Análisis de procesos (BPM),4,0,0,,,,
+E0090,Ingeniería Industrial,2024,M,13.03,1,3.0,Intermedio,0,Excel avanzado;Comunicación efectiva,4,1,0,11.0,Completa,Tecnología,3360.0
+E0091,Ingeniería Industrial,2022,M,13.29,0,0.0,Avanzado,1,Excel avanzado;Inglés avanzado;Gestión de proyectos;Comunicación efectiva,4,1,0,6.0,Completa,Banca y finanzas,3790.0
+E0092,Ingeniería de Sistemas,2025,M,13.94,0,0.0,Intermedio,1,SQL;Análisis de procesos (BPM);Desarrollo web,4,1,0,10.0,Completa,Sector público,3200.0
+E0093,Ingeniería Industrial,2021,F,11.94,2,7.0,Intermedio,0,Excel avanzado;Scrum/Agile;Gestión de proyectos;Lean Six Sigma,3,1,0,10.0,Completa,Manufactura,3260.0
+E0094,Ingeniería Industrial,2020,M,14.16,2,6.0,Básico,4,SQL;Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0095,Ingeniería Industrial,2024,M,14.27,1,6.0,Avanzado,2,Excel avanzado;Power BI;Inglés avanzado;Comunicación efectiva,4,1,1,1.0,Parcial,Sector público,1990.0
+E0096,Ingeniería de Sistemas,2025,M,16.58,0,0.0,Básico,4,SQL;Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos,5,1,1,5.0,Completa,Tecnología,3910.0
+E0097,Ingeniería Industrial,2022,F,12.71,1,5.0,Intermedio,2,SQL;Excel avanzado;Análisis de procesos (BPM),4,1,0,11.0,Completa,Tecnología,2970.0
+E0098,Ingeniería Industrial,2021,M,12.6,4,11.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Análisis de procesos (BPM);Ciberseguridad,4,1,1,4.0,Completa,Tecnología,5290.0
+E0099,Ingeniería Industrial,2021,M,14.2,1,6.0,Básico,0,Scrum/Agile;Gestión de proyectos;Comunicación efectiva,4,1,0,9.0,Completa,Retail,2970.0
+E0100,Ingeniería de Sistemas,2023,M,14.26,0,0.0,Intermedio,6,SQL;Python;Power BI;Comunicación efectiva,3,1,1,1.0,Completa,Tecnología,3700.0
+E0101,ing. sistemas ,2023,M,12.5,1,4.0,Intermedio,1,SQL;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Ciberseguridad;Desarrollo web;Comunicación efectiva,3,1,0,9.0,Parcial,Tecnología,2010.0
+E0102,Ingeniería de Sistemas,2021,M,12.68,1,4.0,Básico,1,SQL;Excel avanzado;Power BI;Gestión de proyectos;Ciberseguridad,4,0,0,,,,
+E0103,Ingeniería Industrial,2020,M,13.9,1,2.0,Avanzado,0,Excel avanzado;Inglés avanzado;Machine Learning;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM),5,1,0,7.0,Completa,Minería,5090.0
+E0104,Ingeniería de Sistemas,2023,M,12.12,0,0.0,Intermedio,4,SQL;Python;Power BI;Machine Learning;Scrum/Agile;Comunicación efectiva,3,1,1,2.0,Completa,Banca y finanzas,4420.0
+E0105,Ingeniería de Sistemas,2025,M,12.67,0,0.0,Intermedio,0,SQL;Python;Excel avanzado;Ciberseguridad;Desarrollo web,3,1,1,5.0,Completa,Manufactura,3390.0
+E0106,Ingeniería de Sistemas,2024,M,13.32,2,8.0,Intermedio,1,SQL;Desarrollo web,5,1,0,11.0,Completa,Banca y finanzas,3800.0
+E0107,Ingeniería Industrial,2023,F,14.49,2,8.0,Intermedio,1,Python;Comunicación efectiva,3,1,0,12.0,Completa,Manufactura,4370.0
+E0108,Ingeniería Industrial,2020,M,12.41,3,13.0,Avanzado,0,Power BI;Inglés avanzado;Gestión de proyectos,5,1,1,2.0,Parcial,Banca y finanzas,2590.0
+E0109,Ingeniería Industrial,2021,M,10.8,0,0.0,Intermedio,0,SQL;Excel avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),4,1,1,3.0,Completa,Minería,3320.0
+E0110,Ingeniería de Sistemas,2022,F,10.71,4,11.0,Intermedio,1,Python;Machine Learning;Comunicación efectiva,4,1,1,5.0,Completa,Consultoría,3930.0
+E0111,Ingeniería Industrial,2024,M,,2,5.0,Básico,1,SQL;Gestión de proyectos;SAP;Análisis de procesos (BPM),3,1,0,7.0,Completa,Banca y finanzas,3020.0
+E0112,Ingeniería Industrial,2025,M,11.49,0,0.0,Básico,1,Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0113,Ingeniería Industrial,2025,M,13.0,0,0.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado,5,1,0,11.0,Completa,Banca y finanzas,3890.0
+E0114,INGENIERIA INDUSTRIAL,2025,M,11.65,3,17.0,Básico,3,SQL;Python;Power BI;Machine Learning;Scrum/Agile;Análisis de procesos (BPM),2,1,1,4.0,Completa,Consultoría,3860.0
+E0115,Ingeniería Industrial,2025,F,12.29,1,4.0,Básico,1,Python,3,1,0,6.0,Completa,Consultoría,2300.0
+E0116,Ingeniería de Sistemas,2025,M,12.19,1,4.0,Intermedio,1,SQL;Python;Cloud (AWS/Azure);Scrum/Agile;Desarrollo web,4,1,1,4.0,Completa,Consultoría,5160.0
+E0117,Ingeniería de Sistemas,2020,M,12.63,1,3.0,Avanzado,0,SQL;Power BI;Inglés avanzado;Scrum/Agile;Gestión de proyectos;Ciberseguridad;Comunicación efectiva,3,1,1,4.0,Completa,Sector público,4020.0
+E0118,Ingeniería de Sistemas,2021,M,14.92,1,3.0,Intermedio,2,SQL;Power BI;Cloud (AWS/Azure);Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Retail,3770.0
+E0119,Ingeniería Industrial,2022,M,14.06,4,16.0,Intermedio,0,SQL;Excel avanzado;Power BI;Gestión de proyectos,4,1,1,2.0,Parcial,Sector público,1610.0
+E0120,Ingeniería de Sistemas,2023,M,13.22,3,10.0,Básico,5,SQL;Python;Cloud (AWS/Azure);Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,4,1,1,2.0,Completa,Minería,4710.0
+E0121,Ingeniería de Sistemas,2020,F,12.6,3,10.0,Intermedio,1,SQL;Python,3,1,1,0.0,Completa,Banca y finanzas,4100.0
+E0122,Ingeniería de Sistemas,2025,F,12.64,1,4.0,Intermedio,2,SQL;Python;Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0123,Ingeniería Industrial,2024,M,13.63,0,0.0,Básico,0,Excel avanzado;SAP;Análisis de procesos (BPM);Comunicación efectiva,2,1,0,11.0,Completa,Tecnología,2640.0
+E0124,Ingeniería Industrial,2023,M,13.96,2,12.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado,3,1,0,4.0,Completa,Tecnología,2900.0
+E0125,Ingeniería Industrial,2021,M,12.02,3,9.0,Intermedio,0,SQL;Python;Lean Six Sigma,4,1,1,2.0,Completa,Banca y finanzas,3540.0
+E0126,Ingeniería Industrial,2021,F,13.25,2,8.0,Avanzado,0,Inglés avanzado;Scrum/Agile;SAP;Lean Six Sigma,3,1,1,0.0,Completa,Banca y finanzas,4150.0
+E0127,Ingeniería Industrial,2021,M,10.56,0,0.0,Intermedio,1,Excel avanzado;Power BI;Scrum/Agile;Análisis de procesos (BPM),3,0,0,,,,
+E0128,Ingeniería Industrial,2025,M,13.48,2,7.0,Intermedio,2,Excel avanzado;Comunicación efectiva,3,0,0,,,,
+E0129,ing. sistemas ,2023,F,14.19,2,10.0,Intermedio,2,Power BI;Gestión de proyectos,2,1,1,3.0,Completa,Tecnología,4050.0
+E0130,Ingeniería de Sistemas,2024,M,12.84,0,0.0,Intermedio,5,SQL;Python;Power BI;Scrum/Agile;Análisis de procesos (BPM),4,0,0,,,,
+E0131,Ingeniería Industrial,2022,M,15.56,4,17.0,Básico,3,Python;Excel avanzado;Gestión de proyectos;SAP;Comunicación efectiva,2,1,1,4.0,Completa,Manufactura,3290.0
+E0132,Ingeniería de Sistemas,2022,F,12.05,0,0.0,Básico,3,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,2,0,0,,,,
+E0133,Ingeniería de Sistemas,2022,M,13.48,2,4.0,Básico,1,SQL;Machine Learning;Gestión de proyectos;Ciberseguridad,2,1,0,12.0,Completa,Banca y finanzas,2250.0
+E0134,Ingeniería Industrial,2024,F,13.15,1,6.0,Intermedio,3,SQL;Excel avanzado;Gestión de proyectos;Comunicación efectiva,4,1,0,13.0,Completa,Tecnología,3590.0
+E0135,Ingeniería de Sistemas,2024,M,13.07,1,4.0,Intermedio,1,Python;Análisis de procesos (BPM);Desarrollo web,2,1,1,5.0,Parcial,Retail,2190.0
+E0136,Ingeniería Industrial,2021,M,13.05,1,5.0,Intermedio,1,Cloud (AWS/Azure);Gestión de proyectos;Comunicación efectiva,3,0,0,,,,
+E0137,Ingeniería de Sistemas,2025,M,13.34,0,0.0,Avanzado,2,SQL;Power BI;Inglés avanzado,5,1,1,4.0,Parcial,Sector público,2070.0
+E0138,Ingeniería Industrial,2021,F,14.3,2,11.0,Avanzado,3,Inglés avanzado;Scrum/Agile;Análisis de procesos (BPM),5,1,1,5.0,Completa,Banca y finanzas,5210.0
+E0139,Ingeniería de Sistemas,2025,M,14.99,0,0.0,Básico,3,SQL;Python;Excel avanzado;Power BI;Análisis de procesos (BPM);Desarrollo web,2,1,1,1.0,Completa,Consultoría,5850.0
+E0140,Ingeniería Industrial,2020,M,13.2,1,4.0,Intermedio,1,Excel avanzado;Scrum/Agile;Gestión de proyectos,4,0,0,,,,
+E0141,Ingeniería Industrial,2022,F,14.26,2,10.0,Básico,2,Excel avanzado;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM),3,1,1,3.0,Completa,Manufactura,5040.0
+E0142,Ingeniería Industrial,2025,F,12.29,1,3.0,Intermedio,2,Excel avanzado;Comunicación efectiva,2,1,0,5.0,Completa,Banca y finanzas,2800.0
+E0143,Ingeniería de Sistemas,2021,F,14.2,1,3.0,Intermedio,5,SQL;Scrum/Agile;Gestión de proyectos,3,1,0,12.0,Completa,Banca y finanzas,2690.0
+E0144,Ingeniería de Sistemas,2022,M,12.21,2,12.0,Básico,3,SQL;Python;Excel avanzado;Machine Learning;Scrum/Agile,5,1,1,5.0,Completa,Sector público,3960.0
+E0145,Ingeniería Industrial,2023,M,14.62,1,4.0,Avanzado,1,Power BI;Inglés avanzado;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,4.0,Parcial,Consultoría,2540.0
+E0146,Ingeniería Industrial,2021,M,16.07,2,10.0,Avanzado,2,Excel avanzado;Inglés avanzado;SAP;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,4.0,Completa,Banca y finanzas,3150.0
+E0147,Ingeniería Industrial,2024,M,13.04,3,14.0,Básico,1,SQL;Excel avanzado;Power BI;Gestión de proyectos;SAP;Lean Six Sigma;Análisis de procesos (BPM),4,1,1,4.0,Completa,Consultoría,3320.0
+E0148,Ingeniería Industrial,2025,M,10.5,1,5.0,,0,Excel avanzado;Inglés avanzado;Comunicación efectiva,1,1,0,8.0,Completa,Tecnología,3130.0
+E0149,Ingeniería Industrial,2025,M,12.49,3,16.0,Básico,2,Machine Learning;Desarrollo web,3,0,0,,,,
+E0150,Ingeniería Industrial,2022,M,14.8,2,9.0,Intermedio,3,Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,1.0,Completa,Manufactura,3990.0
+E0151,INGENIERIA INDUSTRIAL,2023,M,13.92,1,3.0,Intermedio,2,Scrum/Agile;Ciberseguridad;Desarrollo web,3,0,0,,,,
+E0152,Ingeniería de Sistemas,2021,F,13.52,4,8.0,Avanzado,0,SQL;Python;Excel avanzado;Inglés avanzado;Comunicación efectiva,3,1,1,6.0,Completa,Banca y finanzas,4850.0
+E0153,Ingeniería Industrial,2021,M,14.51,1,4.0,Intermedio,1,Análisis de procesos (BPM);Comunicación efectiva,3,1,0,11.0,Completa,Tecnología,2580.0
+E0154,Ingeniería de Sistemas,2021,M,13.83,0,0.0,Intermedio,4,SQL;Python;Power BI;Scrum/Agile;Gestión de proyectos;Desarrollo web,3,1,1,2.0,Completa,Sector público,4130.0
+E0155,Ingeniería Industrial,2025,M,14.78,1,4.0,Avanzado,1,Python;Excel avanzado;Inglés avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,0.0,Completa,Banca y finanzas,3590.0
+E0156,Ingeniería de Sistemas,2025,M,14.4,1,3.0,Intermedio,2,SQL;Python;Excel avanzado;Power BI;Ciberseguridad;Desarrollo web,4,1,1,6.0,Completa,Tecnología,4340.0
+E0157,Ingeniería Industrial,2024,F,15.18,1,3.0,Intermedio,0,SQL;Excel avanzado;Scrum/Agile;Gestión de proyectos;Ciberseguridad;Comunicación efectiva,4,0,0,,,,
+E0158,Ingeniería de Sistemas,2023,M,13.67,1,4.0,Avanzado,0,SQL;Excel avanzado;Power BI;Inglés avanzado;Machine Learning;Comunicación efectiva,3,1,1,5.0,Completa,Tecnología,5450.0
+E0159,Ingeniería de Sistemas,2023,M,14.38,2,11.0,Avanzado,0,SQL;Python;Inglés avanzado;Machine Learning;SAP,4,1,1,2.0,Completa,Tecnología,4680.0
+E0160,Ingeniería de Sistemas,2023,M,12.8,3,8.0,Intermedio,2,SQL;Python;Comunicación efectiva,4,1,1,6.0,Completa,Minería,3960.0
+E0161,Ingeniería Industrial,2023,M,12.42,2,9.0,Intermedio,3,Python;Excel avanzado;Machine Learning;Gestión de proyectos,3,1,1,5.0,Completa,Tecnología,5420.0
+E0162,Ingeniería de Sistemas,2023,F,15.42,1,5.0,Intermedio,5,SQL;Power BI;Scrum/Agile;Análisis de procesos (BPM);Ciberseguridad;Desarrollo web,3,1,1,0.0,Completa,Retail,4780.0
+E0163,Ingeniería Industrial,2021,F,13.48,1,6.0,Avanzado,3,SQL;Python;Excel avanzado;Inglés avanzado;Gestión de proyectos;Análisis de procesos (BPM),4,1,0,11.0,Completa,Manufactura,3710.0
+E0164,Ingeniería Industrial,2021,F,14.25,0,0.0,Intermedio,0,Análisis de procesos (BPM);Desarrollo web,2,1,0,7.0,Completa,Banca y finanzas,2850.0
+E0165,Ingeniería de Sistemas,2025,F,13.36,4,23.0,Intermedio,1,Python;Excel avanzado;Cloud (AWS/Azure);Desarrollo web;Comunicación efectiva,5,1,1,4.0,Completa,Manufactura,3520.0
+E0166,Ingeniería Industrial,2023,F,12.44,0,0.0,Básico,1,Power BI;Comunicación efectiva,2,0,0,,,,
+E0167,Ingeniería de Sistemas,2025,M,13.21,1,5.0,Básico,1,Excel avanzado;Machine Learning;Scrum/Agile;Lean Six Sigma;Desarrollo web,3,0,0,,,,
+E0168,Ingeniería de Sistemas,2021,F,15.07,1,2.0,Intermedio,2,SQL;Python;Excel avanzado;Ciberseguridad;Comunicación efectiva,3,1,1,1.0,Completa,Manufactura,3080.0
+E0169,Ingeniería Industrial,2023,F,13.92,0,0.0,Intermedio,0,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,5,1,1,3.0,Parcial,Consultoría,1630.0
+E0170,Ingeniería de Sistemas,2021,M,10.98,0,0.0,Avanzado,3,SQL;Inglés avanzado;Cloud (AWS/Azure);Scrum/Agile;Lean Six Sigma;Desarrollo web;Comunicación efectiva,3,1,0,7.0,Completa,Manufactura,3980.0
+E0171,Ingeniería Industrial,2021,M,12.92,0,0.0,Intermedio,1,Gestión de proyectos,3,1,0,6.0,Parcial,Consultoría,1260.0
+E0172,Ingeniería Industrial,2020,M,15.52,0,0.0,Intermedio,2,Comunicación efectiva,3,1,1,2.0,Completa,Tecnología,3640.0
+E0173,Ingeniería Industrial,2020,M,12.92,1,4.0,Básico,2,Python;Excel avanzado;Power BI;Lean Six Sigma;Comunicación efectiva,3,1,0,14.0,Completa,Sector público,3250.0
+E0174,Ingeniería de Sistemas,2025,M,10.86,3,13.0,Avanzado,1,Inglés avanzado,3,0,0,,,,
+E0175,Ingeniería Industrial,2022,M,15.66,1,2.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Gestión de proyectos;SAP;Lean Six Sigma;Análisis de procesos (BPM),3,1,0,4.0,Completa,Retail,4490.0
+E0176,Ingeniería Industrial,2024,M,14.09,2,8.0,Intermedio,0,Power BI;Comunicación efectiva,1,1,1,4.0,Parcial,Manufactura,1670.0
+E0177,Ingeniería Industrial,2023,M,13.11,0,0.0,Intermedio,1,Scrum/Agile;Gestión de proyectos,3,1,0,10.0,Completa,Tecnología,3140.0
+E0178,Ingeniería de Sistemas,2022,M,12.72,2,11.0,Avanzado,4,SQL;Inglés avanzado;Cloud (AWS/Azure);Machine Learning;Desarrollo web;Comunicación efectiva,3,1,1,2.0,Completa,Banca y finanzas,4020.0
+E0179,Ingeniería de Sistemas,2023,M,14.61,3,18.0,Básico,0,SQL;Python;Machine Learning;Scrum/Agile;Análisis de procesos (BPM),4,1,1,4.0,Parcial,Retail,2110.0
+E0180,Ingeniería de Sistemas,2021,M,12.5,0,0.0,Intermedio,3,SQL;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,5,0,0,,,,
+E0181,Ingeniería de Sistemas,2025,F,14.69,0,0.0,Avanzado,1,SQL;Inglés avanzado;Desarrollo web;Comunicación efectiva,3,1,1,0.0,Completa,Consultoría,3700.0
+E0182,Ingeniería de Sistemas,2025,M,13.9,2,6.0,Intermedio,2,SQL;Python;Excel avanzado;Machine Learning;Ciberseguridad;Comunicación efectiva,4,1,1,2.0,Completa,Banca y finanzas,4340.0
+E0183,Ingeniería Industrial,2024,F,13.52,1,4.0,Básico,1,Power BI,2,1,0,9.0,Completa,Manufactura,2690.0
+E0184,Ingeniería Industrial,2023,F,13.39,1,5.0,,0,SQL;Excel avanzado;Comunicación efectiva,4,0,0,,,,
+E0185,Ingeniería de Sistemas,2021,F,12.97,2,8.0,Básico,2,Scrum/Agile;Gestión de proyectos;Ciberseguridad,3,0,0,,,,
+E0186,Ingeniería de Sistemas,2025,M,14.56,0,0.0,Básico,2,SQL;Power BI;Machine Learning;Scrum/Agile;Comunicación efectiva,2,0,0,,,,
+E0187,Ingeniería Industrial,2022,M,12.08,1,2.0,Intermedio,0,Power BI;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,9.0,Completa,Retail,3760.0
+E0188,Ingeniería Industrial,2020,M,11.09,0,0.0,Intermedio,1,Python;Excel avanzado;Lean Six Sigma;Análisis de procesos (BPM),5,0,0,,,,
+E0189,Ingeniería de Sistemas,2022,M,14.0,1,5.0,Intermedio,4,SQL;Excel avanzado;Desarrollo web,4,1,1,1.0,Completa,Banca y finanzas,3620.0
+E0190,Ingeniería Industrial,2024,F,14.02,1,4.0,Intermedio,2,Python;Excel avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,2.0,Completa,Minería,3390.0
+E0191,Ingeniería de Sistemas,2024,M,13.82,1,4.0,Básico,1,SQL;Python;Excel avanzado;Cloud (AWS/Azure);Machine Learning;Comunicación efectiva,3,1,1,5.0,Completa,Banca y finanzas,3660.0
+E0192,Ingeniería Industrial,2024,F,13.73,0,0.0,Intermedio,2,Gestión de proyectos,4,1,0,14.0,Completa,Tecnología,2350.0
+E0193,ing. sistemas ,2024,F,12.78,1,6.0,Básico,1,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,4.0,Completa,Banca y finanzas,3040.0
+E0194,Ingeniería de Sistemas,2021,M,14.22,1,3.0,Básico,4,SQL;Power BI;Gestión de proyectos;Desarrollo web,4,1,1,5.0,Completa,Banca y finanzas,4810.0
+E0195,Ingeniería Industrial,2025,M,13.14,0,0.0,Avanzado,3,SQL;Excel avanzado;Power BI;Inglés avanzado;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM),4,1,1,4.0,Completa,Banca y finanzas,5970.0
+E0196,Ingeniería Industrial,2023,F,12.57,2,11.0,Intermedio,0,Excel avanzado;Gestión de proyectos;Comunicación efectiva,4,1,0,12.0,Completa,Minería,2700.0
+E0197,Ingeniería de Sistemas,2024,M,12.79,0,0.0,Intermedio,1,Python;Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web,4,1,0,13.0,Completa,Consultoría,4250.0
+E0198,Ingeniería de Sistemas,2020,F,15.83,3,17.0,Avanzado,4,SQL;Excel avanzado;Inglés avanzado;Machine Learning;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,3,1,1,4.0,Completa,Manufactura,5110.0
+E0199,Ingeniería Industrial,2025,M,10.94,1,3.0,Intermedio,1,Excel avanzado;Lean Six Sigma,4,0,0,,,,
+E0200,Ingeniería Industrial,2022,M,13.85,0,0.0,Intermedio,0,SQL;Excel avanzado;Gestión de proyectos,5,1,0,14.0,Completa,Retail,3090.0
+E0201,Ingeniería de Sistemas,2020,M,11.02,1,2.0,Intermedio,0,Python;Gestión de proyectos,3,0,0,,,,
+E0202,Ingeniería de Sistemas,2023,M,13.06,1,4.0,Intermedio,1,SQL;Excel avanzado;Machine Learning;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web,2,1,1,0.0,Completa,Manufactura,5680.0
+E0203,Ingeniería Industrial,2021,F,12.64,0,0.0,Intermedio,1,Power BI;Gestión de proyectos,4,1,1,2.0,Completa,Retail,3180.0
+E0204,Ingeniería Industrial,2021,M,10.5,1,2.0,Intermedio,1,Análisis de procesos (BPM);Comunicación efectiva,3,1,0,5.0,Completa,Banca y finanzas,3510.0
+E0205,INGENIERIA INDUSTRIAL,2024,M,13.71,1,2.0,Intermedio,2,SQL;Python;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,2.0,Completa,Banca y finanzas,3970.0
+E0206,ing. sistemas ,2022,M,12.71,1,3.0,Básico,0,Excel avanzado;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,4,1,0,7.0,Parcial,Sector público,1170.0
+E0207,Ingeniería Industrial,2025,F,10.5,0,0.0,Intermedio,3,SQL;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0208,Ingeniería de Sistemas,2022,M,14.29,1,4.0,Intermedio,4,SQL;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM),3,0,0,,,,
+E0209,Ingeniería Industrial,2024,M,15.07,1,3.0,Básico,2,Power BI;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,3,1,1,1.0,Completa,Retail,3480.0
+E0210,Ingeniería Industrial,2023,F,15.14,0,0.0,Avanzado,2,Inglés avanzado;Scrum/Agile;Gestión de proyectos,5,1,0,4.0,Completa,Tecnología,4270.0
+E0211,Ingeniería de Sistemas,2024,F,13.67,0,0.0,Avanzado,2,Python;Excel avanzado;Power BI;Inglés avanzado;Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos,3,1,0,11.0,Completa,Consultoría,5090.0
+E0212,Ingeniería de Sistemas,2023,M,13.26,2,5.0,Avanzado,2,Python;Excel avanzado;Inglés avanzado;Gestión de proyectos;SAP;Desarrollo web;Comunicación efectiva,2,1,1,1.0,Completa,Consultoría,4540.0
+E0213,Ingeniería Industrial,2023,M,14.93,1,4.0,Intermedio,1,Excel avanzado;Gestión de proyectos;SAP;Comunicación efectiva,2,0,0,,,,
+E0214,Ingeniería de Sistemas,2025,F,15.39,1,5.0,Intermedio,1,Python;Power BI;Cloud (AWS/Azure);Scrum/Agile;Desarrollo web,4,1,1,2.0,Completa,Tecnología,3540.0
+E0215,Ingeniería de Sistemas,2022,M,14.67,2,10.0,Básico,1,Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos;Comunicación efectiva,2,1,1,3.0,Completa,Tecnología,5050.0
+E0216,Ingeniería de Sistemas,2021,M,11.98,0,0.0,Intermedio,1,SQL;Excel avanzado;Power BI;Scrum/Agile;Desarrollo web;Comunicación efectiva,2,1,1,6.0,Completa,Consultoría,4580.0
+E0217,Ingeniería Industrial,2024,M,13.46,0,0.0,Intermedio,0,Excel avanzado;Comunicación efectiva,4,0,0,,,,
+E0218,Ingeniería Industrial,2025,M,13.77,0,0.0,Básico,2,SQL;Python;Excel avanzado;Lean Six Sigma;Análisis de procesos (BPM);Desarrollo web,4,1,0,4.0,Completa,Retail,3790.0
+E0219,Ingeniería de Sistemas,2020,M,10.85,2,7.0,Básico,0,SQL;Python;Excel avanzado;Gestión de proyectos;Desarrollo web;Comunicación efectiva,3,0,0,,,,
+E0220,Ingeniería Industrial,2023,M,13.81,2,10.0,Básico,2,Excel avanzado;Lean Six Sigma,4,0,0,,,,
+E0221,Ingeniería Industrial,2025,M,16.15,0,0.0,Avanzado,3,Excel avanzado;Power BI;Inglés avanzado;Scrum/Agile;SAP;Comunicación efectiva,4,1,1,2.0,Parcial,Tecnología,2290.0
+E0222,Ingeniería Industrial,2024,M,14.03,1,5.0,Básico,5,Excel avanzado;Machine Learning;SAP;Comunicación efectiva,4,0,0,,,,
+E0223,Ingeniería de Sistemas,2025,M,15.12,2,4.0,Intermedio,2,SQL;Excel avanzado;Cloud (AWS/Azure);Machine Learning;Desarrollo web,4,1,1,4.0,Completa,Manufactura,5040.0
+E0224,Ingeniería de Sistemas,2023,M,13.44,4,11.0,Básico,2,SQL;Python;Machine Learning;Gestión de proyectos;Desarrollo web,1,1,1,5.0,Parcial,Consultoría,1830.0
+E0225,Ingeniería Industrial,2024,M,13.1,3,7.0,Básico,3,Excel avanzado;Machine Learning,3,1,1,3.0,Completa,Banca y finanzas,3390.0
+E0226,Ingeniería de Sistemas,2022,F,13.7,2,6.0,Intermedio,1,SQL;Excel avanzado;Scrum/Agile;Desarrollo web;Comunicación efectiva,4,1,1,4.0,Completa,Tecnología,5130.0
+E0227,Ingeniería Industrial,2025,M,12.14,3,6.0,Intermedio,0,SQL;Gestión de proyectos,3,1,1,2.0,Completa,Tecnología,4810.0
+E0228,Ingeniería de Sistemas,2022,M,11.95,4,16.0,Intermedio,3,SQL;Python;Excel avanzado;Machine Learning;Gestión de proyectos,3,1,1,6.0,Completa,Consultoría,4160.0
+E0229,Ingeniería de Sistemas,2024,M,14.85,1,4.0,Avanzado,1,Python;Inglés avanzado;Scrum/Agile,4,1,1,6.0,Completa,Tecnología,4310.0
+E0230,Ingeniería Industrial,2022,M,14.98,1,5.0,Avanzado,0,Python;Power BI;Inglés avanzado;Gestión de proyectos;SAP;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,2.0,Completa,Retail,3980.0
+E0231,Ingeniería Industrial,2023,M,11.91,2,7.0,Intermedio,3,SQL;Excel avanzado;Power BI;Lean Six Sigma;Comunicación efectiva,5,1,1,5.0,Completa,Banca y finanzas,4570.0
+E0232,Ingeniería Industrial,2024,M,14.46,0,0.0,Avanzado,2,SQL;Excel avanzado;Inglés avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,4,0,0,,,,
+E0233,Ingeniería de Sistemas,2023,M,13.09,0,0.0,Intermedio,0,SQL;Python;Machine Learning;Análisis de procesos (BPM);Desarrollo web,3,1,1,0.0,Completa,Banca y finanzas,3070.0
+E0234,ing. sistemas ,2025,F,13.64,2,4.0,Intermedio,1,SQL;Python;Gestión de proyectos;Análisis de procesos (BPM),3,0,0,,,,
+E0235,Ingeniería de Sistemas,2022,F,13.8,1,5.0,,1,SQL;Excel avanzado;Inglés avanzado;Machine Learning;Ciberseguridad,1,1,0,15.0,Completa,Manufactura,3340.0
+E0236,Ingeniería de Sistemas,2024,F,14.49,1,2.0,Avanzado,2,SQL;Python;Inglés avanzado;Cloud (AWS/Azure);SAP;Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Banca y finanzas,5060.0
+E0237,Ingeniería Industrial,2022,F,13.31,0,0.0,Intermedio,2,Excel avanzado;Lean Six Sigma;Comunicación efectiva,2,1,0,7.0,Completa,Manufactura,2620.0
+E0238,Ingeniería de Sistemas,2022,M,15.03,0,0.0,Básico,1,SQL;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0239,Ingeniería Industrial,2023,M,13.6,1,4.0,Básico,3,Gestión de proyectos;Análisis de procesos (BPM),4,1,0,13.0,Completa,Banca y finanzas,3450.0
+E0240,Ingeniería Industrial,2021,M,14.01,2,9.0,Intermedio,1,Power BI;Gestión de proyectos;SAP;Comunicación efectiva,4,1,1,0.0,Completa,Manufactura,3820.0
+E0241,Ingeniería de Sistemas,2020,F,12.12,0,0.0,Intermedio,3,SQL;Gestión de proyectos;Desarrollo web;Comunicación efectiva,5,0,0,,,,
+E0242,Ingeniería de Sistemas,2024,M,16.01,0,0.0,,0,SQL;Machine Learning;Comunicación efectiva,3,1,0,10.0,Completa,Tecnología,38700.0
+E0243,Ingeniería Industrial,2024,F,13.81,1,5.0,Avanzado,0,SQL;Power BI;Inglés avanzado;Scrum/Agile;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,5,1,1,0.0,Completa,Banca y finanzas,5500.0
+E0244,Ingeniería Industrial,2024,M,14.13,2,11.0,Avanzado,3,SQL;Python;Inglés avanzado;Gestión de proyectos;Lean Six Sigma,4,1,1,1.0,Completa,Tecnología,4080.0
+E0245,Ingeniería de Sistemas,2020,F,11.11,0,0.0,Intermedio,2,Python;Machine Learning;Análisis de procesos (BPM);Comunicación efectiva,2,1,0,6.0,Completa,Tecnología,3440.0
+E0246,Ingeniería de Sistemas,2022,M,12.13,0,0.0,Avanzado,2,SQL;Inglés avanzado;Análisis de procesos (BPM);Ciberseguridad,3,0,0,,,,
+E0247,Ingeniería de Sistemas,2021,F,14.81,2,7.0,Básico,1,SQL;Cloud (AWS/Azure);Machine Learning,3,1,1,6.0,Completa,Minería,4590.0
+E0248,Ingeniería Industrial,2024,M,13.57,4,20.0,Intermedio,0,SQL;Lean Six Sigma,4,1,0,9.0,Parcial,Tecnología,1570.0
+E0249,Ingeniería Industrial,2025,M,10.71,3,13.0,Básico,1,Excel avanzado;Comunicación efectiva,3,0,0,,,,
+E0250,Ingeniería Industrial,2021,M,14.55,0,0.0,,1,Python;Power BI;Scrum/Agile;Análisis de procesos (BPM),3,1,1,3.0,Completa,Consultoría,3850.0
+E0251,Ingeniería de Sistemas,2024,F,12.49,2,5.0,Intermedio,0,Python;Excel avanzado,3,0,0,,,,
+E0252,Ingeniería de Sistemas,2021,M,15.03,2,5.0,Avanzado,1,SQL;Excel avanzado;Power BI;Inglés avanzado;Cloud (AWS/Azure);Machine Learning;Comunicación efectiva,3,1,1,4.0,Completa,Manufactura,820.0
+E0253,Ingeniería Industrial,2022,M,13.09,3,12.0,Intermedio,2,Excel avanzado,4,1,1,0.0,Completa,Tecnología,3440.0
+E0254,Ingeniería Industrial,2021,M,13.47,1,3.0,Avanzado,0,Inglés avanzado;Comunicación efectiva,4,1,0,10.0,Completa,Tecnología,4990.0
+E0255,Ingeniería Industrial,2022,M,14.73,0,0.0,Intermedio,1,Gestión de proyectos;Comunicación efectiva,4,0,0,,,,
+E0256,Ingeniería de Sistemas,2024,M,,1,2.0,Avanzado,2,Python;Excel avanzado;Power BI;Inglés avanzado;Comunicación efectiva,3,0,0,,,,
+E0257,Ingeniería de Sistemas,2025,F,11.91,0,0.0,Intermedio,3,SQL;Excel avanzado;Cloud (AWS/Azure);SAP;Desarrollo web,4,0,0,,,,
+E0258,Ingeniería Industrial,2021,F,12.94,2,5.0,Intermedio,4,Python;Excel avanzado;Comunicación efectiva,2,1,1,5.0,Completa,Retail,3440.0
+E0259,Ingeniería Industrial,2023,F,14.28,2,5.0,Básico,0,Python;Excel avanzado;Comunicación efectiva,2,0,0,,,,
+E0260,Ingeniería de Sistemas,2024,F,11.47,0,0.0,Intermedio,3,SQL;Excel avanzado;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,2,1,0,5.0,Completa,Manufactura,4650.0
+E0261,Ingeniería Industrial,2025,M,11.03,0,0.0,Básico,3,Power BI;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,2.0,Completa,Consultoría,3750.0
+E0262,Ingeniería de Sistemas,2024,M,14.27,1,6.0,Intermedio,3,SQL;Excel avanzado;Machine Learning;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,1,1,3.0,Completa,Consultoría,3230.0
+E0263,Ingeniería Industrial,2021,M,12.42,0,0.0,,3,Excel avanzado;Inglés avanzado;Lean Six Sigma,3,1,1,0.0,Completa,Consultoría,5190.0
+E0264,Ingeniería Industrial,2024,M,12.69,0,0.0,Avanzado,1,Excel avanzado;Inglés avanzado;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0265,Ingeniería de Sistemas,2022,M,10.79,4,15.0,Intermedio,3,SQL;Python;Power BI;Scrum/Agile;SAP,3,1,1,1.0,Completa,Retail,600.0
+E0266,Ingeniería Industrial,2025,M,12.32,0,0.0,Básico,2,Gestión de proyectos;Análisis de procesos (BPM),4,0,0,,,,
+E0267,ing. sistemas ,2022,M,13.19,1,2.0,Intermedio,0,Excel avanzado;Análisis de procesos (BPM),3,1,1,6.0,Completa,Banca y finanzas,4060.0
+E0268,Ingeniería Industrial,2024,F,14.41,1,3.0,Intermedio,2,Excel avanzado;Gestión de proyectos;Desarrollo web,3,1,0,13.0,Completa,Tecnología,3590.0
+E0269,Ingeniería Industrial,2020,M,12.2,1,2.0,Intermedio,3,SQL;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,2,1,0,9.0,Completa,Banca y finanzas,3360.0
+E0270,Ingeniería Industrial,2022,M,15.35,3,7.0,Avanzado,0,Excel avanzado;Inglés avanzado;Gestión de proyectos;Desarrollo web,3,0,0,,,,
+E0271,Ingeniería Industrial,2025,F,12.31,1,4.0,,0,Python;Power BI;Machine Learning;Lean Six Sigma;Comunicación efectiva,4,1,0,15.0,Completa,Tecnología,610.0
+E0272,Ingeniería Industrial,2024,M,12.31,2,5.0,Avanzado,0,Inglés avanzado;Scrum/Agile;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,3,1,0,6.0,Completa,Manufactura,3100.0
+E0273,Ingeniería Industrial,2023,M,15.2,2,5.0,Avanzado,3,Inglés avanzado;Scrum/Agile;SAP;Comunicación efectiva,3,1,1,6.0,Completa,Sector público,3770.0
+E0274,Ingeniería de Sistemas,2025,M,13.47,1,4.0,Intermedio,1,SQL;Python;Power BI;Scrum/Agile;Análisis de procesos (BPM),5,1,1,3.0,Completa,Tecnología,4940.0
+E0275,Ingeniería de Sistemas,2025,M,12.48,1,4.0,Intermedio,1,Python;Gestión de proyectos;Ciberseguridad,3,0,0,,,,
+E0276,Ingeniería Industrial,2022,M,13.0,0,0.0,Avanzado,1,SQL;Excel avanzado;Inglés avanzado;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,2.0,Completa,Retail,3620.0
+E0277,Ingeniería Industrial,2023,F,14.96,2,4.0,,3,SQL;Python;Excel avanzado;Inglés avanzado;Gestión de proyectos,5,1,1,1.0,Parcial,Banca y finanzas,2700.0
+E0278,Ingeniería Industrial,2023,F,15.11,1,3.0,Avanzado,3,Excel avanzado;Inglés avanzado;Gestión de proyectos;Comunicación efectiva,3,1,1,3.0,Completa,Consultoría,4780.0
+E0279,Ingeniería de Sistemas,2024,M,12.14,2,6.0,Intermedio,3,SQL;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,2,1,1,2.0,Completa,Manufactura,4750.0
+E0280,Ingeniería de Sistemas,2022,M,13.14,2,10.0,Intermedio,0,SQL;Comunicación efectiva,5,1,0,12.0,Completa,Minería,3590.0
+E0281,Ingeniería Industrial,2021,M,13.32,2,11.0,Intermedio,1,,4,0,0,,,,
+E0282,Ingeniería Industrial,2025,M,11.92,0,0.0,Avanzado,1,Excel avanzado;Inglés avanzado;Lean Six Sigma;Comunicación efectiva,3,0,0,,,,
+E0283,Ingeniería Industrial,2025,M,13.13,1,4.0,Intermedio,1,Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,12.0,Completa,Minería,3230.0
+E0284,Ingeniería Industrial,2025,M,13.21,1,5.0,,1,Excel avanzado;Comunicación efectiva,4,0,0,,,,
+E0285,Ingeniería de Sistemas,2025,M,14.68,1,5.0,Intermedio,0,SQL;Python;Análisis de procesos (BPM);Desarrollo web,5,1,1,2.0,Completa,Tecnología,4580.0
+E0286,Ingeniería Industrial,2024,M,14.77,2,5.0,Intermedio,3,Excel avanzado;Power BI;Gestión de proyectos,3,1,0,11.0,Completa,Banca y finanzas,2780.0
+E0287,Ingeniería Industrial,2024,F,12.77,0,0.0,Intermedio,0,Scrum/Agile;Comunicación efectiva,4,1,0,4.0,Completa,Minería,3650.0
+E0288,Ingeniería Industrial,2024,F,12.92,1,4.0,Intermedio,0,Power BI,2,1,1,2.0,Completa,Manufactura,2670.0
+E0289,Ingeniería Industrial,2023,M,14.06,1,4.0,Avanzado,3,Inglés avanzado;SAP,4,1,0,7.0,Completa,Consultoría,3320.0
+E0290,Ingeniería Industrial,2023,M,,2,5.0,Intermedio,2,Excel avanzado;Scrum/Agile;Comunicación efectiva,3,1,1,0.0,Completa,Consultoría,3120.0
+E0291,Ingeniería de Sistemas,2021,F,13.97,0,0.0,Intermedio,1,Python;Power BI;Machine Learning;Scrum/Agile;Comunicación efectiva,4,1,0,4.0,Parcial,Tecnología,1630.0
+E0292,Ingeniería Industrial,2024,M,13.09,1,3.0,Básico,2,SQL;Scrum/Agile;Gestión de proyectos;SAP;Lean Six Sigma,3,1,0,5.0,Completa,Retail,960.0
+E0293,Ingeniería de Sistemas,2022,M,11.94,1,3.0,Intermedio,3,Excel avanzado;Power BI;Scrum/Agile;Gestión de proyectos;Desarrollo web,3,0,0,,,,
+E0294,Ingeniería Industrial,2021,F,11.96,0,0.0,Avanzado,0,Excel avanzado;Inglés avanzado;Scrum/Agile;SAP;Comunicación efectiva,3,1,0,7.0,Completa,Banca y finanzas,3320.0
+E0295,Ingeniería de Sistemas,2023,F,15.08,0,0.0,Avanzado,2,SQL;Excel avanzado;Inglés avanzado;Ciberseguridad,4,1,0,8.0,Completa,Manufactura,4430.0
+E0296,Ingeniería de Sistemas,2022,F,13.0,2,8.0,Intermedio,1,SQL;Python;Excel avanzado;Machine Learning;Desarrollo web,5,1,1,5.0,Completa,Banca y finanzas,4000.0
+E0297,Ingeniería de Sistemas,2021,M,15.33,1,3.0,Avanzado,1,SQL;Inglés avanzado;Gestión de proyectos,3,1,1,4.0,Completa,Retail,4610.0
+E0298,Ingeniería de Sistemas,2025,F,12.53,1,2.0,Intermedio,1,SQL;Excel avanzado;Power BI;Desarrollo web,4,1,1,0.0,Completa,Banca y finanzas,5480.0
+E0299,Ingeniería de Sistemas,2025,F,13.58,3,16.0,Intermedio,1,Python;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,1,1,0.0,Completa,Banca y finanzas,4890.0
+E0300,Ingeniería de Sistemas,2021,F,16.31,0,0.0,Avanzado,0,SQL;Python;Inglés avanzado;Desarrollo web,3,1,1,1.0,Completa,Retail,4220.0
+E0301,Ingeniería de Sistemas,2020,M,11.83,3,7.0,Intermedio,0,SQL;Excel avanzado;Power BI;Scrum/Agile;Comunicación efectiva,2,1,1,5.0,Completa,Minería,4250.0
+E0302,Ingeniería Industrial,2022,F,10.73,0,0.0,Intermedio,3,SQL;Excel avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),2,0,0,,,,
+E0303,Ingeniería Industrial,2024,M,14.87,2,10.0,Intermedio,1,Power BI;Comunicación efectiva,3,1,0,13.0,Parcial,Minería,1780.0
+E0304,Ingeniería Industrial,2025,F,12.13,2,10.0,Básico,1,SQL;Excel avanzado;Comunicación efectiva,1,0,0,,,,
+E0305,Ingeniería de Sistemas,2021,M,13.17,1,6.0,Intermedio,4,SQL;Power BI;Comunicación efectiva,5,1,1,6.0,Parcial,Banca y finanzas,2200.0
+E0306,Ingeniería Industrial,2024,M,12.44,0,0.0,Avanzado,0,Excel avanzado;Inglés avanzado;Ciberseguridad,4,0,0,,,,
+E0307,Ingeniería Industrial,2020,M,13.55,0,0.0,Avanzado,0,Power BI;Inglés avanzado;SAP;Análisis de procesos (BPM),3,0,0,,,,
+E0308,Ingeniería de Sistemas,2022,F,11.96,3,11.0,Básico,4,SQL;Python;Power BI,1,1,1,1.0,Completa,Manufactura,3390.0
+E0309,Ingeniería Industrial,2025,M,12.97,3,8.0,Básico,2,SQL;Excel avanzado;Comunicación efectiva,2,1,1,0.0,Completa,Sector público,3980.0
+E0310,Ingeniería Industrial,2021,M,13.78,2,9.0,Básico,0,Scrum/Agile;Comunicación efectiva,3,1,0,8.0,Completa,Manufactura,2970.0
+E0311,Ingeniería Industrial,2021,F,11.89,2,9.0,Intermedio,0,Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),5,0,0,,,,
+E0312,Ingeniería Industrial,2023,F,12.29,1,3.0,Intermedio,2,SQL;Gestión de proyectos;Comunicación efectiva,3,1,1,4.0,Completa,Consultoría,3300.0
+E0313,Ingeniería Industrial,2024,M,12.75,2,11.0,Intermedio,1,Excel avanzado,4,1,0,11.0,Parcial,Tecnología,1400.0
+E0314,Ingeniería Industrial,2025,M,11.34,0,0.0,Intermedio,1,Excel avanzado;Gestión de proyectos;SAP,3,1,0,15.0,Completa,Tecnología,3160.0
+E0315,Ingeniería Industrial,2025,F,12.65,1,2.0,Intermedio,0,Excel avanzado,3,1,0,12.0,Completa,Sector público,3800.0
+E0316,Ingeniería Industrial,2020,F,13.35,1,3.0,Básico,2,Gestión de proyectos;SAP;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,6.0,Completa,Consultoría,5610.0
+E0317,Ingeniería Industrial,2021,M,12.68,1,5.0,Intermedio,0,Excel avanzado,3,1,0,5.0,Completa,Banca y finanzas,1970.0
+E0318,Ingeniería de Sistemas,2024,M,12.85,1,6.0,Intermedio,1,SQL;Excel avanzado;Cloud (AWS/Azure);Scrum/Agile,3,0,0,,,,
+E0319,Ingeniería Industrial,2022,M,13.17,2,8.0,Básico,0,SQL;Lean Six Sigma,5,1,0,15.0,Completa,Tecnología,2860.0
+E0320,Ingeniería de Sistemas,2025,M,12.35,1,6.0,Básico,1,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos;Ciberseguridad,3,1,1,0.0,Completa,Tecnología,3980.0
+E0321,Ingeniería de Sistemas,2024,M,14.1,1,6.0,Básico,3,SQL;Python;Cloud (AWS/Azure);Machine Learning;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,12.0,Parcial,Banca y finanzas,2020.0
+E0322,Ingeniería Industrial,2020,F,15.07,1,5.0,Avanzado,3,Python;Excel avanzado;Inglés avanzado;Análisis de procesos (BPM),3,1,1,5.0,Completa,Manufactura,4410.0
+E0323,Ingeniería Industrial,2025,M,12.6,1,5.0,Intermedio,1,SQL;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,2.0,Completa,Tecnología,3690.0
+E0324,ing. sistemas ,2021,M,13.83,0,0.0,Intermedio,1,Excel avanzado;Gestión de proyectos;Lean Six Sigma,4,0,0,,,,
+E0325,Ingeniería de Sistemas,2023,F,12.89,0,0.0,Básico,3,SQL;Python;Desarrollo web,4,0,0,,,,
+E0326,Ingeniería de Sistemas,2023,F,13.68,0,0.0,Básico,2,SQL;Python;Machine Learning,4,0,0,,,,
+E0327,INGENIERIA INDUSTRIAL,2023,M,15.24,1,5.0,Avanzado,3,SQL;Python;Excel avanzado;Inglés avanzado;Gestión de proyectos;SAP;Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Retail,5200.0
+E0328,Ingeniería Industrial,2024,M,13.86,1,3.0,Básico,2,Excel avanzado;Análisis de procesos (BPM),3,1,1,4.0,Completa,Manufactura,3030.0
+E0329,Ingeniería de Sistemas,2024,F,10.89,0,0.0,Intermedio,0,SQL;Excel avanzado;Power BI;Ciberseguridad;Comunicación efectiva,3,1,0,15.0,Completa,Manufactura,6310.0
+E0330,Ingeniería Industrial,2025,M,13.79,1,6.0,Básico,0,Power BI;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,4.0,Parcial,Manufactura,1620.0
+E0331,Ingeniería de Sistemas,2025,M,14.8,3,10.0,Avanzado,1,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Machine Learning;Ciberseguridad;Desarrollo web,3,1,1,6.0,Completa,Tecnología,5770.0
+E0332,Ingeniería Industrial,2023,M,12.91,0,0.0,Básico,1,Excel avanzado;Power BI;Gestión de proyectos;Análisis de procesos (BPM);Ciberseguridad;Comunicación efectiva,2,0,0,,,,
+E0333,Ingeniería de Sistemas,2020,M,14.49,3,11.0,Avanzado,1,SQL;Python;Inglés avanzado;Desarrollo web;Comunicación efectiva,2,1,1,2.0,Completa,Minería,4860.0
+E0334,Ingeniería de Sistemas,2024,M,12.3,1,3.0,Avanzado,5,SQL;Power BI;Inglés avanzado;Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web,2,1,1,5.0,Completa,Minería,4970.0
+E0335,Ingeniería Industrial,2025,M,11.27,0,0.0,Básico,0,SQL;Power BI;Análisis de procesos (BPM),4,0,0,,,,
+E0336,Ingeniería de Sistemas,2022,F,,1,5.0,Intermedio,1,SQL;Python;Análisis de procesos (BPM);Desarrollo web,2,1,1,5.0,Completa,Tecnología,3730.0
+E0337,Ingeniería Industrial,2023,M,10.92,1,4.0,Básico,1,SQL;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,4,1,0,5.0,Completa,Retail,2660.0
+E0338,Ingeniería de Sistemas,2023,M,12.89,1,3.0,Intermedio,4,SQL;Python;Power BI;Lean Six Sigma;Ciberseguridad,4,1,1,1.0,Completa,Tecnología,3900.0
+E0339,Ingeniería Industrial,2020,F,14.87,1,4.0,Intermedio,0,SQL;Power BI;Machine Learning;Scrum/Agile;Comunicación efectiva,3,1,1,5.0,Completa,Tecnología,3340.0
+E0340,Ingeniería de Sistemas,2024,F,10.72,1,3.0,Intermedio,2,SQL;Python;Scrum/Agile;Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0341,Ingeniería Industrial,2022,F,11.54,1,4.0,Básico,1,SQL;Python;Excel avanzado;Lean Six Sigma;Análisis de procesos (BPM),4,1,1,0.0,Completa,Consultoría,4760.0
+E0342,Ingeniería de Sistemas,2024,M,11.86,0,0.0,Intermedio,1,SQL;Desarrollo web,1,1,0,7.0,Completa,Tecnología,3550.0
+E0343,Ingeniería de Sistemas,2025,M,13.12,0,0.0,Básico,3,SQL;Comunicación efectiva,3,1,0,11.0,Completa,Tecnología,2520.0
+E0344,Ingeniería de Sistemas,2025,F,12.72,0,0.0,,2,SQL;Inglés avanzado;Comunicación efectiva,4,1,0,15.0,Completa,Consultoría,3260.0
+E0345,Ingeniería de Sistemas,2022,M,15.02,0,0.0,Intermedio,2,SQL;Excel avanzado;Machine Learning;Gestión de proyectos,5,1,1,1.0,Completa,Sector público,3960.0
+E0346,Ingeniería de Sistemas,2022,M,14.44,2,12.0,Básico,0,Excel avanzado,5,1,0,6.0,Completa,Manufactura,2330.0
+E0347,Ingeniería de Sistemas,2024,F,13.84,1,3.0,Avanzado,2,SQL;Python;Inglés avanzado;Análisis de procesos (BPM),2,1,1,5.0,Completa,Consultoría,4850.0
+E0348,Ingeniería Industrial,2025,M,13.39,0,0.0,Intermedio,0,Python;Excel avanzado;Machine Learning;Lean Six Sigma,3,1,0,7.0,Completa,Banca y finanzas,4320.0
+E0349,Ingeniería de Sistemas,2023,F,13.71,1,2.0,Avanzado,0,SQL;Python;Inglés avanzado;Machine Learning;Scrum/Agile;Análisis de procesos (BPM),2,1,1,2.0,Completa,Consultoría,4340.0
+E0350,Ingeniería Industrial,2025,M,12.08,0,0.0,Avanzado,2,SQL;Excel avanzado;Inglés avanzado;Gestión de proyectos,5,1,1,2.0,Completa,Manufactura,4350.0
+E0351,Ingeniería de Sistemas,2021,M,14.31,4,18.0,Básico,2,SQL;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,6.0,Completa,Retail,3500.0
+E0352,Ingeniería Industrial,2025,F,11.75,0,0.0,Intermedio,1,Excel avanzado;Power BI;Gestión de proyectos;SAP,4,1,1,6.0,Completa,Consultoría,3520.0
+E0353,Ingeniería de Sistemas,2020,M,14.29,1,3.0,Intermedio,1,SQL;Python;Excel avanzado;Machine Learning;Scrum/Agile,4,1,1,3.0,Completa,Banca y finanzas,4500.0
+E0354,Ingeniería de Sistemas,2021,M,14.74,0,0.0,Avanzado,3,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Scrum/Agile;Desarrollo web,5,1,1,0.0,Completa,Tecnología,4370.0
+E0355,Ingeniería Industrial,2023,M,13.47,0,0.0,Intermedio,2,Comunicación efectiva,4,1,1,6.0,Completa,Consultoría,3120.0
+E0356,Ingeniería Industrial,2020,M,,1,6.0,Intermedio,1,SQL;Python;SAP,4,0,0,,,,
+E0357,Ingeniería de Sistemas,2020,M,13.72,0,0.0,Intermedio,0,Desarrollo web,4,1,0,9.0,Completa,Minería,3400.0
+E0358,Ingeniería de Sistemas,2020,F,10.5,1,3.0,Básico,0,SQL;Python;Power BI;Scrum/Agile;Gestión de proyectos,3,1,1,0.0,Completa,Manufactura,4850.0
+E0359,Ingeniería Industrial,2023,M,13.59,1,3.0,,0,SQL;Inglés avanzado;Ciberseguridad,4,1,1,6.0,Completa,Tecnología,4750.0
+E0360,Ingeniería de Sistemas,2024,M,13.05,1,4.0,Intermedio,3,SQL;Desarrollo web,4,1,0,4.0,Completa,Minería,4540.0
+E0361,Ingeniería de Sistemas,2020,M,13.13,1,3.0,Intermedio,3,SQL;Scrum/Agile;Desarrollo web,3,1,0,4.0,Completa,Manufactura,3170.0
+E0362,Ingeniería Industrial,2024,M,14.12,0,0.0,Intermedio,1,Scrum/Agile;Gestión de proyectos,3,1,0,12.0,Parcial,Retail,1850.0
+E0363,Ingeniería Industrial,2025,M,13.1,1,5.0,,2,Comunicación efectiva,4,1,0,11.0,Completa,Tecnología,2220.0
+E0364,Ingeniería Industrial,2021,F,11.72,0,0.0,Básico,1,Excel avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),5,0,0,,,,
+E0365,Ingeniería de Sistemas,2021,M,13.02,1,4.0,Básico,5,SQL;Ciberseguridad;Comunicación efectiva,3,0,0,,,,
+E0366,Ingeniería Industrial,2025,F,13.29,2,4.0,Avanzado,1,Excel avanzado;Inglés avanzado;Gestión de proyectos,3,1,0,9.0,Completa,Banca y finanzas,3970.0
+E0367,Ingeniería de Sistemas,2025,M,13.35,1,6.0,Intermedio,4,SQL;Python;Excel avanzado;Power BI;Cloud (AWS/Azure);Machine Learning;Desarrollo web,4,1,1,4.0,Completa,Minería,6160.0
+E0368,Ingeniería de Sistemas,2023,M,13.41,1,4.0,Intermedio,1,SQL;Power BI;Cloud (AWS/Azure);Scrum/Agile;Lean Six Sigma;Desarrollo web,4,0,0,,,,
+E0369,Ingeniería Industrial,2025,M,14.55,0,0.0,Básico,0,Power BI;Análisis de procesos (BPM),3,1,0,8.0,Completa,Tecnología,2750.0
+E0370,Ingeniería de Sistemas,2020,M,11.79,1,2.0,Intermedio,1,SQL;Python;Excel avanzado,5,0,0,,,,
+E0371,Ingeniería de Sistemas,2022,F,13.43,4,18.0,Intermedio,0,SQL;Excel avanzado;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,1,1,3.0,Completa,Tecnología,4380.0
+E0372,Ingeniería Industrial,2024,M,14.88,2,11.0,Intermedio,0,Machine Learning;Comunicación efectiva,4,1,1,4.0,Completa,Banca y finanzas,3910.0
+E0373,Ingeniería Industrial,2021,M,10.95,2,4.0,Intermedio,0,Excel avanzado;Cloud (AWS/Azure);Comunicación efectiva,5,1,1,0.0,Completa,Retail,3850.0
+E0374,Ingeniería Industrial,2024,M,13.43,1,3.0,Intermedio,2,SQL;Excel avanzado;Machine Learning;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM),3,1,1,2.0,Completa,Minería,3820.0
+E0375,Ingeniería Industrial,2023,F,12.44,2,5.0,Básico,0,Power BI,3,0,0,,,,
+E0376,Ingeniería Industrial,2024,F,12.72,2,9.0,Intermedio,0,Power BI;Análisis de procesos (BPM),2,1,0,9.0,Completa,Sector público,3370.0
+E0377,Ingeniería de Sistemas,2023,M,12.02,2,11.0,Intermedio,0,Cloud (AWS/Azure);Scrum/Agile;Comunicación efectiva,3,1,1,5.0,Completa,Manufactura,4010.0
+E0378,Ingeniería Industrial,2022,M,12.98,0,0.0,Intermedio,1,SQL;Python;SAP,2,1,0,4.0,Completa,Tecnología,2670.0
+E0379,Ingeniería Industrial,2021,M,15.59,0,0.0,Básico,2,SQL;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,5.0,Completa,Tecnología,2630.0
+E0380,Ingeniería de Sistemas,2021,F,11.56,1,5.0,Básico,1,SQL;Excel avanzado,4,0,0,,,,
+E0381,Ingeniería de Sistemas,2024,M,11.68,3,15.0,Intermedio,2,Python;Cloud (AWS/Azure);Scrum/Agile;Desarrollo web,3,1,0,4.0,Completa,Banca y finanzas,890.0
+E0382,Ingeniería de Sistemas,2020,M,11.51,2,6.0,Avanzado,3,Python;Inglés avanzado;Desarrollo web,3,1,1,3.0,Completa,Consultoría,3850.0
+E0383,Ingeniería de Sistemas,2020,M,15.45,3,8.0,Intermedio,1,SQL;Machine Learning;Análisis de procesos (BPM);Desarrollo web,4,1,1,1.0,Completa,Tecnología,3930.0
+E0384,Ingeniería Industrial,2021,F,12.6,1,3.0,Básico,0,SQL;Excel avanzado;Comunicación efectiva,2,0,0,,,,
+E0385,Ingeniería Industrial,2021,M,13.17,1,5.0,Intermedio,0,SQL;Excel avanzado;Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0386,Ingeniería de Sistemas,2025,M,12.68,1,5.0,Intermedio,2,SQL;Excel avanzado;SAP,4,1,0,11.0,Completa,Sector público,5310.0
+E0387,Ingeniería de Sistemas,2022,F,11.97,2,9.0,Intermedio,1,SQL;Excel avanzado;Scrum/Agile;Desarrollo web,2,1,1,3.0,Completa,Tecnología,3380.0
+E0388,Ingeniería de Sistemas,2025,M,12.89,1,5.0,Intermedio,2,SQL;Python;Excel avanzado;Machine Learning;Comunicación efectiva,4,1,1,6.0,Completa,Tecnología,5410.0
+E0389,Ingeniería Industrial,2021,M,16.4,1,3.0,Básico,3,Lean Six Sigma;Comunicación efectiva,2,1,0,11.0,Parcial,Consultoría,1370.0
+E0390,Ingeniería de Sistemas,2024,F,15.01,0,0.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Análisis de procesos (BPM);Desarrollo web,3,1,1,0.0,Completa,Manufactura,4180.0
+E0391,Ingeniería de Sistemas,2023,F,12.09,1,2.0,Básico,1,SQL;Python;Análisis de procesos (BPM);Ciberseguridad;Comunicación efectiva,2,1,0,13.0,Completa,Banca y finanzas,3830.0
+E0392,Ingeniería Industrial,2022,M,14.04,1,5.0,Básico,1,SQL;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,5,0,0,,,,
+E0393,Ingeniería de Sistemas,2025,M,12.12,1,4.0,Intermedio,5,SQL;Power BI;Cloud (AWS/Azure);Comunicación efectiva,2,1,1,6.0,Completa,Sector público,3670.0
+E0394,Ingeniería de Sistemas,2025,F,10.89,0,0.0,Intermedio,1,SQL;Python;Power BI;Scrum/Agile;Desarrollo web,2,1,1,5.0,Completa,Tecnología,6000.0
+E0395,Ingeniería Industrial,2025,M,14.53,1,2.0,Básico,2,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,4.0,Parcial,Banca y finanzas,990.0
+E0396,Ingeniería Industrial,2021,M,14.71,2,10.0,Avanzado,0,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Gestión de proyectos;SAP;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,15.0,Completa,Banca y finanzas,4110.0
+E0397,Ingeniería de Sistemas,2021,F,14.56,1,5.0,Avanzado,1,SQL;Python;Power BI;Inglés avanzado;Machine Learning;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,2,1,1,5.0,Completa,Tecnología,5210.0
+E0398,Ingeniería Industrial,2024,M,12.59,0,0.0,Intermedio,1,SQL;Excel avanzado;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,4,0,0,,,,
+E0399,Ingeniería Industrial,2022,M,12.98,0,0.0,Básico,2,Excel avanzado,2,1,0,15.0,Completa,Banca y finanzas,2520.0
+E0400,Ingeniería Industrial,2024,M,,2,11.0,Básico,0,Excel avanzado;Power BI;Gestión de proyectos;SAP;Comunicación efectiva,2,1,0,12.0,Completa,Minería,5090.0
+E0401,Ingeniería Industrial,2023,M,13.71,0,0.0,Avanzado,3,Inglés avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,11.0,Parcial,Banca y finanzas,2140.0
+E0402,Ingeniería de Sistemas,2023,M,12.69,1,5.0,Básico,5,SQL;Python;Excel avanzado;Scrum/Agile;Desarrollo web,4,1,1,6.0,Completa,Tecnología,2610.0
+E0403,Ingeniería de Sistemas,2025,M,11.1,3,14.0,Intermedio,2,SQL;Python;Desarrollo web,5,1,0,12.0,Parcial,Retail,1380.0
+E0404,Ingeniería Industrial,2024,M,13.35,2,11.0,Intermedio,6,Excel avanzado;Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0405,Ingeniería de Sistemas,2020,F,14.6,1,6.0,Intermedio,0,SQL;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0406,Ingeniería de Sistemas,2020,M,11.64,3,13.0,Básico,3,Excel avanzado;Power BI;Gestión de proyectos;Desarrollo web,1,1,1,5.0,Completa,Tecnología,4290.0
+E0407,Ingeniería Industrial,2024,M,,1,4.0,Intermedio,2,SQL;Scrum/Agile,4,1,0,6.0,Completa,Minería,2920.0
+E0408,Ingeniería de Sistemas,2023,F,13.63,2,7.0,Intermedio,2,SQL;Power BI;Cloud (AWS/Azure);Machine Learning;Gestión de proyectos,5,1,0,6.0,Completa,Consultoría,3060.0
+E0409,Ingeniería Industrial,2022,F,14.18,0,0.0,Básico,2,SQL;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,5,1,0,11.0,Completa,Minería,2650.0
+E0410,Ingeniería de Sistemas,2022,M,14.33,2,9.0,Intermedio,1,Python;Power BI;Gestión de proyectos;Análisis de procesos (BPM),4,1,1,3.0,Completa,Consultoría,4940.0
+E0411,Ingeniería de Sistemas,2024,F,12.3,4,9.0,Intermedio,0,SQL;Python;Power BI;Cloud (AWS/Azure);Machine Learning;Scrum/Agile;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,2,1,1,5.0,Completa,Tecnología,3330.0
+E0412,Ingeniería de Sistemas,2025,F,11.1,1,3.0,Básico,1,Python;Power BI;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,3,0,0,,,,
+E0413,Ingeniería Industrial,2023,F,12.51,1,6.0,Intermedio,2,SQL;Excel avanzado;Gestión de proyectos,5,1,0,12.0,Parcial,Tecnología,1990.0
+E0414,Ingeniería de Sistemas,2022,M,,4,22.0,Básico,4,SQL;Excel avanzado;Power BI;Cloud (AWS/Azure);Scrum/Agile,2,1,1,4.0,Completa,Banca y finanzas,3770.0
+E0415,Ingeniería Industrial,2022,M,12.5,1,6.0,Intermedio,0,Excel avanzado;SAP;Lean Six Sigma;Comunicación efectiva,2,1,1,3.0,Completa,Manufactura,3060.0
+E0416,Ingeniería Industrial,2023,M,12.3,0,0.0,,0,SQL;Excel avanzado;Power BI;Inglés avanzado;Comunicación efectiva,4,0,0,,,,
+E0417,Ingeniería Industrial,2022,F,10.83,3,15.0,Avanzado,3,SQL;Excel avanzado;Inglés avanzado;Cloud (AWS/Azure);Análisis de procesos (BPM),3,1,1,1.0,Completa,Manufactura,4030.0
+E0418,Ingeniería de Sistemas,2023,F,15.48,1,5.0,Intermedio,0,SQL;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Ciberseguridad;Comunicación efectiva,2,1,1,1.0,Completa,Tecnología,3400.0
+E0419,Ingeniería Industrial,2024,M,14.27,0,0.0,Intermedio,2,Excel avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,0,0,,,,
+E0420,Ingeniería de Sistemas,2020,M,14.2,1,3.0,Intermedio,1,Ciberseguridad;Comunicación efectiva,4,1,0,6.0,Completa,Consultoría,2960.0
+E0421,Ingeniería de Sistemas,2020,M,14.46,0,0.0,Intermedio,0,SQL;Python;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,3,1,1,0.0,Completa,Minería,3510.0
+E0422,Ingeniería Industrial,2021,F,13.95,0,0.0,Intermedio,1,Gestión de proyectos;SAP;Lean Six Sigma,2,1,0,15.0,Completa,Manufactura,3450.0
+E0423,Ingeniería Industrial,2025,F,12.88,1,4.0,Básico,2,SQL;Power BI;Gestión de proyectos;Comunicación efectiva,5,1,0,4.0,Completa,Banca y finanzas,3000.0
+E0424,Ingeniería Industrial,2024,F,12.99,1,5.0,Intermedio,1,SQL;Gestión de proyectos,3,0,0,,,,
+E0425,Ingeniería de Sistemas,2021,M,12.64,1,5.0,Avanzado,1,SQL;Excel avanzado;Inglés avanzado;Ciberseguridad,5,1,1,4.0,Completa,Manufactura,4290.0
+E0426,Ingeniería de Sistemas,2025,M,16.63,1,3.0,Intermedio,2,SQL;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,1.0,Completa,Manufactura,3970.0
+E0427,Ingeniería Industrial,2023,M,,0,0.0,,1,SQL;Excel avanzado;Gestión de proyectos,3,1,0,15.0,Completa,Tecnología,880.0
+E0428,Ingeniería de Sistemas,2023,M,12.6,1,3.0,Básico,3,Python;Power BI;Comunicación efectiva,3,0,0,,,,
+E0429,Ingeniería Industrial,2025,M,13.81,1,5.0,,2,Inglés avanzado;Gestión de proyectos,5,1,1,5.0,Completa,Banca y finanzas,4240.0
+E0430,Ingeniería de Sistemas,2020,M,11.89,1,3.0,Intermedio,3,SQL;Cloud (AWS/Azure),5,1,1,2.0,Completa,Consultoría,4220.0
+E0431,Ingeniería de Sistemas,2021,F,15.16,2,10.0,Avanzado,2,SQL;Python;Excel avanzado;Inglés avanzado;Desarrollo web,2,1,1,3.0,Completa,Retail,4840.0
+E0432,Ingeniería de Sistemas,2023,M,12.34,0,0.0,Básico,1,Machine Learning;Ciberseguridad;Comunicación efectiva,4,1,0,12.0,Parcial,Sector público,1500.0
+E0433,Ingeniería de Sistemas,2021,M,13.85,0,0.0,Avanzado,6,SQL;Excel avanzado;Inglés avanzado;Análisis de procesos (BPM);Desarrollo web,3,1,1,6.0,Parcial,Manufactura,2730.0
+E0434,Ingeniería de Sistemas,2024,M,14.59,1,3.0,Intermedio,3,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos,2,1,1,5.0,Completa,Manufactura,4080.0
+E0435,Ingeniería Industrial,2021,F,13.7,4,20.0,Básico,1,SQL;Python;Excel avanzado;Comunicación efectiva,4,1,1,2.0,Completa,Consultoría,4150.0
+E0436,Ingeniería Industrial,2020,M,13.32,2,5.0,Intermedio,1,Excel avanzado;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,2,0,0,,,,
+E0437,Ingeniería Industrial,2021,M,13.21,4,11.0,Básico,0,Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,15.0,Completa,Manufactura,2590.0
+E0438,Ingeniería Industrial,2023,F,13.13,3,11.0,Avanzado,1,Python;Excel avanzado;Inglés avanzado;Comunicación efectiva,3,1,1,0.0,Completa,Minería,6610.0
+E0439,Ingeniería de Sistemas,2021,M,12.45,0,0.0,Intermedio,2,SQL;Python;Excel avanzado;Cloud (AWS/Azure);Scrum/Agile;Desarrollo web;Comunicación efectiva,3,1,1,2.0,Completa,Banca y finanzas,4020.0
+E0440,Ingeniería de Sistemas,2021,M,12.62,0,0.0,Intermedio,1,Power BI;Análisis de procesos (BPM),3,1,1,5.0,Parcial,Banca y finanzas,1770.0
+E0441,Ingeniería de Sistemas,2025,F,15.12,0,0.0,Intermedio,3,SQL;Power BI;Desarrollo web,2,1,1,1.0,Completa,Banca y finanzas,4550.0
+E0442,Ingeniería Industrial,2022,M,13.06,1,6.0,Básico,1,Excel avanzado;Power BI;Gestión de proyectos;Comunicación efectiva,5,1,0,10.0,Completa,Manufactura,3290.0
+E0443,Ingeniería de Sistemas,2022,M,12.18,3,12.0,Intermedio,1,SQL;Power BI;Cloud (AWS/Azure),4,1,1,0.0,Completa,Banca y finanzas,4180.0
+E0444,Ingeniería Industrial,2020,M,12.53,1,4.0,Avanzado,2,SQL;Inglés avanzado,5,1,0,12.0,Completa,Tecnología,4080.0
+E0445,Ingeniería Industrial,2022,M,14.63,1,4.0,Intermedio,1,Python;Excel avanzado;Comunicación efectiva,3,1,1,0.0,Completa,Tecnología,4010.0
+E0446,Ingeniería de Sistemas,2022,F,14.08,0,0.0,Básico,1,SQL;Scrum/Agile;Análisis de procesos (BPM),3,0,0,,,,
+E0447,Ingeniería de Sistemas,2024,M,13.93,0,0.0,Intermedio,3,SQL;Python;Machine Learning;Scrum/Agile;Gestión de proyectos;Ciberseguridad,5,1,0,10.0,Completa,Retail,3870.0
+E0448,Ingeniería de Sistemas,2021,M,12.87,1,5.0,Intermedio,1,SQL;Python;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM),3,1,0,8.0,Completa,Retail,3260.0
+E0449,Ingeniería Industrial,2025,F,13.95,3,6.0,Avanzado,0,Inglés avanzado;Comunicación efectiva,3,1,1,4.0,Completa,Retail,3690.0
+E0450,Ingeniería de Sistemas,2025,M,12.36,0,0.0,Intermedio,2,Python;Excel avanzado;Scrum/Agile;Lean Six Sigma;Comunicación efectiva,4,1,1,2.0,Completa,Tecnología,4740.0
+E0451,Ingeniería Industrial,2020,M,12.86,1,3.0,Intermedio,0,Gestión de proyectos,2,1,0,11.0,Completa,Tecnología,3340.0
+E0452,Ingeniería de Sistemas,2020,F,14.46,1,4.0,Avanzado,1,Excel avanzado;Inglés avanzado;Cloud (AWS/Azure);Comunicación efectiva,4,1,1,6.0,Completa,Manufactura,4760.0
+E0453,Ingeniería de Sistemas,2020,M,14.34,1,3.0,Básico,0,SQL;Excel avanzado;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,1,0,6.0,Completa,Manufactura,3060.0
+E0454,Ingeniería Industrial,2024,M,11.92,1,4.0,Básico,2,Machine Learning;Comunicación efectiva,5,0,0,,,,
+E0455,Ingeniería Industrial,2021,F,12.09,1,5.0,Básico,0,Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,15.0,Completa,Banca y finanzas,4150.0
+E0456,Ingeniería Industrial,2025,M,13.34,2,7.0,Básico,2,SQL;Excel avanzado;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,5,0,0,,,,
+E0457,Ingeniería de Sistemas,2024,M,15.44,0,0.0,Avanzado,1,SQL;Excel avanzado;Inglés avanzado;Cloud (AWS/Azure);Gestión de proyectos;Desarrollo web,3,1,1,3.0,Parcial,Banca y finanzas,3330.0
+E0458,Ingeniería Industrial,2025,M,10.71,1,3.0,Intermedio,1,Excel avanzado;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,3,1,0,5.0,Completa,Manufactura,3960.0
+E0459,Ingeniería de Sistemas,2023,F,13.56,0,0.0,Intermedio,4,SQL;Python;Machine Learning;Desarrollo web,5,1,1,6.0,Completa,Retail,6320.0
+E0460,Ingeniería de Sistemas,2025,F,11.41,2,6.0,Básico,2,SQL;Ciberseguridad;Desarrollo web,2,1,0,13.0,Completa,Manufactura,3520.0
+E0461,Ingeniería de Sistemas,2020,M,12.38,1,5.0,Avanzado,3,SQL;Python;Excel avanzado;Inglés avanzado;Scrum/Agile;Gestión de proyectos,2,1,1,0.0,Completa,Consultoría,4930.0
+E0462,Ingeniería Industrial,2022,F,12.73,1,3.0,Básico,3,Análisis de procesos (BPM);Comunicación efectiva,4,1,0,6.0,Completa,Consultoría,3280.0
+E0463,Ingeniería de Sistemas,2022,M,12.65,2,6.0,Avanzado,0,SQL;Python;Inglés avanzado;Gestión de proyectos;Desarrollo web;Comunicación efectiva,5,1,1,1.0,Completa,Consultoría,4450.0
+E0464,Ingeniería Industrial,2025,F,12.51,0,0.0,Básico,1,Excel avanzado,4,1,0,5.0,Completa,Consultoría,2920.0
+E0465,Ingeniería de Sistemas,2023,M,13.21,2,8.0,Básico,2,SQL;Python;Power BI;Desarrollo web,4,1,1,3.0,Parcial,Banca y finanzas,2470.0
+E0466,Ingeniería de Sistemas,2025,M,12.5,3,6.0,,1,SQL;Python;Excel avanzado;Gestión de proyectos,2,1,0,14.0,Completa,Banca y finanzas,3870.0
+E0467,Ingeniería de Sistemas,2021,M,11.3,2,12.0,Intermedio,0,SQL;Scrum/Agile;Ciberseguridad,3,1,1,1.0,Parcial,Consultoría,2050.0
+E0468,Ingeniería de Sistemas,2025,M,14.21,1,3.0,Básico,4,Power BI,2,1,1,3.0,Parcial,Manufactura,1850.0
+E0469,Ingeniería Industrial,2023,F,14.18,0,0.0,Básico,0,Excel avanzado;Comunicación efectiva,4,0,0,,,,
+E0470,Ingeniería Industrial,2023,M,14.3,1,4.0,Básico,0,SQL;Power BI;Scrum/Agile,2,1,0,13.0,Completa,Banca y finanzas,3340.0
+E0471,Ingeniería Industrial,2025,M,11.2,0,0.0,Intermedio,3,,2,1,0,8.0,Completa,Tecnología,1010.0
+E0472,Ingeniería Industrial,2022,M,13.59,0,0.0,Intermedio,1,Gestión de proyectos;SAP;Lean Six Sigma,4,1,0,8.0,Parcial,Manufactura,1740.0
+E0473,Ingeniería Industrial,2022,F,14.08,2,4.0,Avanzado,2,SQL;Inglés avanzado;Comunicación efectiva,4,1,1,0.0,Completa,Sector público,3600.0
+E0474,Ingeniería Industrial,2023,M,11.86,0,0.0,Básico,1,Python;Excel avanzado;Lean Six Sigma;Comunicación efectiva,3,1,0,11.0,Completa,Banca y finanzas,2700.0
+E0475,Ingeniería Industrial,2021,M,13.21,2,9.0,Intermedio,3,Excel avanzado;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,6.0,Completa,Banca y finanzas,4400.0
+E0476,Ingeniería Industrial,2022,M,13.05,2,12.0,Básico,1,SQL;Lean Six Sigma;Comunicación efectiva,4,1,1,4.0,Completa,Tecnología,4040.0
+E0477,Ingeniería Industrial,2021,M,15.59,2,11.0,Intermedio,2,Excel avanzado;Power BI;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,14.0,Completa,Manufactura,3970.0
+E0478,Ingeniería de Sistemas,2020,F,15.7,2,11.0,Intermedio,3,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos;Ciberseguridad,2,1,1,5.0,Completa,Banca y finanzas,3950.0
+E0479,ing. sistemas ,2025,F,11.04,3,13.0,Intermedio,2,SQL;Python;Power BI;Cloud (AWS/Azure);Análisis de procesos (BPM),4,1,1,3.0,Parcial,Minería,2120.0
+E0480,Ingeniería Industrial,2023,F,16.44,1,3.0,Avanzado,0,Excel avanzado;Inglés avanzado;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,4,1,1,3.0,Completa,Tecnología,3560.0
+E0481,Ingeniería Industrial,2022,M,12.01,0,0.0,Intermedio,2,,4,1,0,8.0,Parcial,Banca y finanzas,1150.0
+E0482,Ingeniería Industrial,2022,F,14.47,2,9.0,Básico,0,SAP;Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0483,Ingeniería de Sistemas,2023,M,14.46,1,4.0,Avanzado,2,Inglés avanzado;Desarrollo web;Comunicación efectiva,2,1,1,2.0,Parcial,Tecnología,2860.0
+E0484,Ingeniería Industrial,2024,F,11.91,1,5.0,Intermedio,1,SQL;Excel avanzado;Cloud (AWS/Azure);Lean Six Sigma;Análisis de procesos (BPM),4,1,0,14.0,Completa,Consultoría,3560.0
+E0485,Ingeniería Industrial,2025,M,13.84,0,0.0,Intermedio,0,Python;Excel avanzado;Power BI;Gestión de proyectos;Análisis de procesos (BPM),3,1,1,1.0,Completa,Retail,5710.0
+E0486,Ingeniería Industrial,2025,F,13.06,1,5.0,Básico,2,SAP;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0487,Ingeniería Industrial,2022,M,13.92,1,3.0,Intermedio,1,Excel avanzado,3,0,0,,,,
+E0488,Ingeniería Industrial,2022,M,13.5,2,12.0,Avanzado,3,SQL;Inglés avanzado;Gestión de proyectos;SAP,3,1,1,2.0,Completa,Tecnología,3590.0
+E0489,Ingeniería de Sistemas,2023,M,14.76,0,0.0,Intermedio,2,Python;Power BI;Scrum/Agile,4,1,0,7.0,Completa,Retail,3360.0
+E0490,Ingeniería de Sistemas,2023,M,13.3,0,0.0,Intermedio,2,SQL;Power BI;Cloud (AWS/Azure);Machine Learning,2,1,1,3.0,Completa,Manufactura,3420.0
+E0491,Ingeniería de Sistemas,2023,M,12.98,2,10.0,Intermedio,1,SQL;Python;Excel avanzado;Ciberseguridad;Comunicación efectiva,3,1,1,6.0,Completa,Consultoría,3290.0
+E0492,Ingeniería de Sistemas,2024,M,14.62,1,5.0,Avanzado,1,SQL;Python;Inglés avanzado;Desarrollo web;Comunicación efectiva,3,1,1,1.0,Completa,Minería,3810.0
+E0493,Ingeniería de Sistemas,2023,M,13.95,2,10.0,Avanzado,2,SQL;Python;Excel avanzado;Inglés avanzado;Scrum/Agile;SAP,5,1,1,0.0,Parcial,Banca y finanzas,2440.0
+E0494,Ingeniería Industrial,2022,F,14.15,2,12.0,Básico,2,Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,4,1,1,0.0,Completa,Banca y finanzas,3050.0
+E0495,Ingeniería de Sistemas,2022,M,12.34,0,0.0,Intermedio,2,Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,2,1,0,6.0,Completa,Tecnología,3270.0
+E0496,Ingeniería Industrial,2022,M,11.84,0,0.0,Básico,2,Excel avanzado;Ciberseguridad;Comunicación efectiva,5,1,0,10.0,Completa,Banca y finanzas,3150.0
+E0497,Ingeniería Industrial,2020,F,12.46,1,3.0,Intermedio,0,Comunicación efectiva,5,1,0,12.0,Completa,Manufactura,2320.0
+E0498,Ingeniería de Sistemas,2021,M,12.39,3,12.0,Básico,1,SQL;Python;Desarrollo web;Comunicación efectiva,2,1,1,2.0,Completa,Sector público,3950.0
+E0499,Ingeniería Industrial,2024,F,14.22,0,0.0,Intermedio,1,Excel avanzado;Desarrollo web;Comunicación efectiva,1,1,0,8.0,Completa,Tecnología,3820.0
+E0500,Ingeniería Industrial,2022,F,14.47,1,2.0,Avanzado,1,SQL;Inglés avanzado;Gestión de proyectos,3,1,0,6.0,Completa,Minería,4300.0
+E0501,Ingeniería de Sistemas,2021,M,13.0,4,17.0,Básico,4,SQL;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,4,1,1,4.0,Completa,Manufactura,4270.0
+E0502,Ingeniería de Sistemas,2023,F,15.06,2,10.0,Básico,2,SQL;Cloud (AWS/Azure);Machine Learning;Desarrollo web,5,1,1,6.0,Completa,Tecnología,3850.0
+E0503,Ingeniería de Sistemas,2024,M,14.98,0,0.0,Intermedio,2,SQL;Python;Power BI;Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,3,1,1,1.0,Completa,Banca y finanzas,4180.0
+E0504,Ingeniería Industrial,2021,M,13.52,0,0.0,Intermedio,1,Ciberseguridad;Comunicación efectiva,5,0,0,,,,
+E0505,Ingeniería Industrial,2025,M,12.13,1,4.0,Avanzado,0,SQL;Excel avanzado;Power BI;Inglés avanzado;Desarrollo web,1,1,1,1.0,Completa,Manufactura,5930.0
+E0506,Ingeniería de Sistemas,2025,M,15.25,3,8.0,Avanzado,2,Excel avanzado;Inglés avanzado;Cloud (AWS/Azure);Scrum/Agile;Desarrollo web;Comunicación efectiva,3,1,1,1.0,Completa,Banca y finanzas,5050.0
+E0507,Ingeniería Industrial,2023,M,13.12,1,5.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Comunicación efectiva,3,0,0,,,,
+E0508,Ingeniería de Sistemas,2024,M,13.36,2,6.0,Intermedio,1,SQL;Python,4,1,0,4.0,Completa,Banca y finanzas,3840.0
+E0509,Ingeniería Industrial,2020,M,12.76,0,0.0,Intermedio,1,Excel avanzado;Scrum/Agile;Lean Six Sigma;Comunicación efectiva,5,1,1,3.0,Completa,Retail,3980.0
+E0510,Ingeniería Industrial,2025,F,12.04,0,0.0,Básico,0,Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0511,Ingeniería Industrial,2022,M,11.29,2,5.0,Intermedio,1,SQL;Excel avanzado;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM),2,1,1,5.0,Completa,Tecnología,3870.0
+E0512,Ingeniería de Sistemas,2025,M,14.02,0,0.0,Intermedio,1,SQL;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,6.0,Completa,Minería,4040.0
+E0513,Ingeniería Industrial,2023,F,12.18,1,5.0,Avanzado,4,Python;Inglés avanzado;Gestión de proyectos,4,0,0,,,,
+E0514,Ingeniería Industrial,2020,M,17.18,4,9.0,Intermedio,0,SQL;Comunicación efectiva,2,1,1,4.0,Completa,Tecnología,2620.0
+E0515,Ingeniería Industrial,2020,F,11.79,1,5.0,Intermedio,1,Excel avanzado;Power BI;Machine Learning;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,2,1,1,4.0,Completa,Tecnología,4530.0
+E0516,Ingeniería Industrial,2024,M,11.57,0,0.0,Intermedio,0,Power BI;Comunicación efectiva,4,1,1,3.0,Completa,Tecnología,3410.0
+E0517,Ingeniería Industrial,2023,F,13.86,1,3.0,Avanzado,1,Python;Power BI;Inglés avanzado,3,1,1,2.0,Completa,Tecnología,2970.0
+E0518,Ingeniería de Sistemas,2020,F,15.19,3,12.0,Básico,1,SQL;Python;Excel avanzado;Power BI;Cloud (AWS/Azure);Scrum/Agile;Desarrollo web;Comunicación efectiva,2,1,1,1.0,Parcial,Consultoría,1820.0
+E0519,Ingeniería Industrial,2024,F,,2,5.0,Intermedio,3,Excel avanzado;Power BI,3,1,0,13.0,Completa,Consultoría,3150.0
+E0520,Ingeniería de Sistemas,2025,F,13.94,3,14.0,Intermedio,0,Python;Excel avanzado;Scrum/Agile;Gestión de proyectos,4,1,1,2.0,Completa,Manufactura,4320.0
+E0521,Ingeniería de Sistemas,2023,F,10.8,0,0.0,Básico,2,SQL;Ciberseguridad;Desarrollo web,3,0,0,,,,
+E0522,Ingeniería Industrial,2023,F,12.32,1,6.0,Básico,0,SQL;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,2,0,0,,,,
+E0523,Ingeniería Industrial,2020,F,11.8,0,0.0,Intermedio,2,Excel avanzado;Gestión de proyectos,5,1,0,5.0,Completa,Tecnología,2400.0
+E0524,Ingeniería de Sistemas,2024,F,10.74,1,5.0,Avanzado,4,SQL;Python;Inglés avanzado;Gestión de proyectos;Desarrollo web,4,1,1,0.0,Completa,Tecnología,5030.0
+E0525,Ingeniería Industrial,2022,M,13.35,0,0.0,Avanzado,3,Excel avanzado;Inglés avanzado;Comunicación efectiva,3,1,0,7.0,Parcial,Tecnología,2070.0
+E0526,Ingeniería Industrial,2025,M,10.5,1,3.0,Intermedio,1,Excel avanzado;Gestión de proyectos;SAP;Lean Six Sigma,3,0,0,,,,
+E0527,Ingeniería de Sistemas,2022,M,11.48,1,4.0,Avanzado,5,SQL;Inglés avanzado;Scrum/Agile;Desarrollo web;Comunicación efectiva,4,1,1,3.0,Completa,Consultoría,5140.0
+E0528,Ingeniería de Sistemas,2023,F,12.5,1,4.0,Intermedio,3,Ciberseguridad,2,1,1,5.0,Completa,Minería,2760.0
+E0529,Ingeniería de Sistemas,2022,F,12.12,1,6.0,Intermedio,3,Power BI;Machine Learning;Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web,4,1,0,15.0,Completa,Consultoría,750.0
+E0530,Ingeniería Industrial,2021,F,13.72,1,2.0,Intermedio,0,Python;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM);Ciberseguridad;Comunicación efectiva,2,1,0,14.0,Completa,Tecnología,4620.0
+E0531,Ingeniería de Sistemas,2024,F,13.6,0,0.0,Intermedio,1,SQL;Python;Excel avanzado;Cloud (AWS/Azure);Gestión de proyectos;Desarrollo web;Comunicación efectiva,3,0,0,,,,
+E0532,Ingeniería de Sistemas,2023,M,14.36,3,10.0,Intermedio,2,SQL;Python;Excel avanzado;Desarrollo web,2,0,0,,,,
+E0533,Ingeniería Industrial,2023,M,14.18,0,0.0,Básico,0,Excel avanzado;Análisis de procesos (BPM),2,1,0,8.0,Completa,Retail,2240.0
+E0534,Ingeniería de Sistemas,2025,M,14.68,2,11.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Machine Learning;Gestión de proyectos,5,1,0,9.0,Completa,Manufactura,5500.0
+E0535,Ingeniería Industrial,2025,M,13.2,2,11.0,Básico,1,Lean Six Sigma;Comunicación efectiva,3,0,0,,,,
+E0536,Ingeniería Industrial,2025,M,13.59,1,6.0,Básico,0,SQL;Power BI;Análisis de procesos (BPM),4,0,0,,,,
+E0537,Ingeniería Industrial,2021,F,13.86,0,0.0,Básico,0,Python;Excel avanzado;Power BI;SAP;Lean Six Sigma;Análisis de procesos (BPM),2,0,0,,,,
+E0538,Ingeniería Industrial,2023,M,13.38,1,4.0,Intermedio,0,Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM),3,0,0,,,,
+E0539,Ingeniería Industrial,2025,M,12.68,3,15.0,Avanzado,1,Excel avanzado;Inglés avanzado;Gestión de proyectos;Comunicación efectiva,4,1,1,4.0,Completa,Tecnología,4780.0
+E0540,Ingeniería de Sistemas,2022,M,12.77,0,0.0,Avanzado,2,SQL;Python;Inglés avanzado;Scrum/Agile;Desarrollo web,4,1,0,12.0,Completa,Tecnología,37200.0
+E0541,Ingeniería de Sistemas,2020,M,12.14,1,5.0,Básico,1,SQL;Power BI;Cloud (AWS/Azure);Comunicación efectiva,1,1,1,3.0,Parcial,Minería,2250.0
+E0542,Ingeniería de Sistemas,2025,M,13.75,3,9.0,Intermedio,2,SQL;Excel avanzado;Desarrollo web,4,1,1,0.0,Completa,Minería,3940.0
+E0543,Ingeniería de Sistemas,2023,M,13.08,1,3.0,Básico,4,SQL;Python;Scrum/Agile;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0544,ing. sistemas ,2023,M,12.34,1,5.0,Intermedio,3,SQL;Python;Excel avanzado;Cloud (AWS/Azure);Gestión de proyectos;Ciberseguridad,5,1,1,6.0,Completa,Tecnología,2770.0
+E0545,Ingeniería Industrial,2025,F,12.34,0,0.0,Intermedio,0,SQL;Excel avanzado;Comunicación efectiva,3,1,1,2.0,Parcial,Manufactura,1800.0
+E0546,Ingeniería Industrial,2024,M,11.63,2,12.0,Básico,1,SQL;Python;Scrum/Agile;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,1,1,1,0.0,Parcial,Manufactura,2390.0
+E0547,Ingeniería Industrial,2023,F,14.47,0,0.0,Intermedio,1,Excel avanzado;Machine Learning;Lean Six Sigma;Comunicación efectiva,3,1,0,4.0,Completa,Banca y finanzas,3840.0
+E0548,Ingeniería Industrial,2022,M,13.3,1,2.0,Intermedio,1,SQL;Excel avanzado,2,0,0,,,,
+E0549,Ingeniería de Sistemas,2022,M,12.08,0,0.0,Avanzado,3,SQL;Python;Inglés avanzado,4,1,0,15.0,Completa,Retail,3970.0
+E0550,Ingeniería Industrial,2020,F,14.25,1,3.0,Intermedio,0,Excel avanzado;Scrum/Agile;Lean Six Sigma;Ciberseguridad,1,1,1,4.0,Completa,Sector público,5330.0
+E0551,Ingeniería Industrial,2024,M,12.47,1,4.0,Intermedio,1,SQL;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM),3,1,1,2.0,Completa,Banca y finanzas,4150.0
+E0552,Ingeniería Industrial,2025,F,11.37,0,0.0,Básico,1,Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,5,1,0,6.0,Completa,Consultoría,2700.0
+E0553,Ingeniería Industrial,2022,M,14.53,0,0.0,Intermedio,5,Excel avanzado;Gestión de proyectos;SAP;Comunicación efectiva,3,1,0,9.0,Parcial,Retail,1980.0
+E0554,Ingeniería de Sistemas,2022,M,12.5,0,0.0,Avanzado,5,SQL;Python;Inglés avanzado;Scrum/Agile;Comunicación efectiva,4,1,1,1.0,Completa,Tecnología,5550.0
+E0555,Ingeniería Industrial,2025,M,12.67,0,0.0,Avanzado,6,SQL;Excel avanzado;Inglés avanzado;Comunicación efectiva,2,0,0,,,,
+E0556,Ingeniería Industrial,2020,M,13.25,1,3.0,Básico,1,SQL;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM),2,0,0,,,,
+E0557,Ingeniería Industrial,2023,F,14.69,2,7.0,Intermedio,1,Python;Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,1,0,15.0,Completa,Manufactura,3680.0
+E0558,Ingeniería Industrial,2023,F,13.23,2,10.0,Básico,1,SQL;Python;Excel avanzado,3,1,1,5.0,Completa,Manufactura,4470.0
+E0559,Ingeniería de Sistemas,2024,M,11.64,0,0.0,Avanzado,3,SQL;Excel avanzado;Inglés avanzado,3,1,1,2.0,Completa,Banca y finanzas,4880.0
+E0560,Ingeniería Industrial,2021,F,13.91,1,2.0,Intermedio,0,Excel avanzado;Power BI;Gestión de proyectos,2,1,0,14.0,Parcial,Consultoría,1260.0
+E0561,Ingeniería Industrial,2024,M,12.57,1,4.0,Básico,3,SQL;Excel avanzado;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,3,0,0,,,,
+E0562,Ingeniería Industrial,2022,F,15.65,1,4.0,Intermedio,4,Excel avanzado;Power BI;Gestión de proyectos;SAP,2,1,0,10.0,Completa,Tecnología,3000.0
+E0563,Ingeniería de Sistemas,2024,M,13.2,1,3.0,Básico,1,SQL;Scrum/Agile,4,1,0,8.0,Completa,Manufactura,2720.0
+E0564,Ingeniería de Sistemas,2020,M,10.5,1,2.0,Básico,2,SQL;Python,5,1,0,4.0,Completa,Sector público,2130.0
+E0565,Ingeniería de Sistemas,2023,M,13.66,0,0.0,Intermedio,2,SQL;Python;Scrum/Agile;Análisis de procesos (BPM),4,1,0,12.0,Completa,Retail,680.0
+E0566,Ingeniería de Sistemas,2023,F,15.73,4,11.0,Avanzado,2,Python;Power BI;Inglés avanzado;Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Minería,4010.0
+E0567,Ingeniería de Sistemas,2021,M,15.25,1,3.0,Básico,1,SQL;Python;Gestión de proyectos;Desarrollo web,1,1,1,0.0,Completa,Tecnología,3370.0
+E0568,Ingeniería Industrial,2021,M,15.58,1,3.0,Intermedio,3,SQL;Excel avanzado;Power BI;SAP;Lean Six Sigma,2,1,1,2.0,Completa,Banca y finanzas,2860.0
+E0569,INGENIERIA INDUSTRIAL,2021,F,11.87,2,9.0,Intermedio,1,Excel avanzado,5,0,0,,,,
+E0570,Ingeniería Industrial,2022,M,14.39,2,8.0,Básico,1,SQL;Scrum/Agile;SAP;Análisis de procesos (BPM),2,1,1,2.0,Completa,Retail,3530.0
+E0571,Ingeniería Industrial,2020,M,12.26,0,0.0,Intermedio,0,Excel avanzado,3,0,0,,,,
+E0572,Ingeniería de Sistemas,2025,F,,0,0.0,Intermedio,3,SQL;Python;SAP;Comunicación efectiva,4,1,1,6.0,Parcial,Retail,2010.0
+E0573,Ingeniería Industrial,2022,M,11.55,2,9.0,Avanzado,1,Inglés avanzado;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,0,0,,,,
+E0574,Ingeniería de Sistemas,2025,F,12.36,1,3.0,Intermedio,2,SQL;Python,3,1,0,10.0,Parcial,Sector público,1590.0
+E0575,Ingeniería de Sistemas,2025,M,12.32,1,6.0,Intermedio,2,SQL;Python;Excel avanzado;Power BI;Gestión de proyectos;Desarrollo web,3,1,1,1.0,Parcial,Sector público,1560.0
+E0576,Ingeniería Industrial,2020,M,14.37,2,6.0,Avanzado,3,SQL;Excel avanzado;Inglés avanzado;Scrum/Agile,3,1,1,6.0,Completa,Minería,3400.0
+E0577,Ingeniería de Sistemas,2024,M,14.24,0,0.0,Básico,5,Python;Comunicación efectiva,3,1,0,13.0,Completa,Retail,2450.0
+E0578,Ingeniería de Sistemas,2025,M,13.56,3,17.0,Intermedio,3,Python;Scrum/Agile;Análisis de procesos (BPM),3,1,1,5.0,Completa,Manufactura,4340.0
+E0579,Ingeniería de Sistemas,2024,F,11.44,1,5.0,Básico,1,Python;Power BI;Cloud (AWS/Azure);Ciberseguridad,4,1,0,11.0,Completa,Banca y finanzas,3950.0
+E0580,ing. sistemas ,2023,M,12.79,1,3.0,Intermedio,2,Power BI;Gestión de proyectos,4,1,1,5.0,Completa,Tecnología,4840.0
+E0581,Ingeniería Industrial,2023,M,12.23,1,5.0,Intermedio,0,Python;Comunicación efectiva,5,1,0,5.0,Completa,Tecnología,2360.0
+E0582,Ingeniería Industrial,2020,M,14.33,0,0.0,,1,Scrum/Agile;Lean Six Sigma;Comunicación efectiva,4,0,0,,,,
+E0583,Ingeniería Industrial,2023,M,14.73,1,3.0,Intermedio,2,SQL;Scrum/Agile;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),4,0,0,,,,
+E0584,Ingeniería Industrial,2025,F,14.57,2,11.0,Intermedio,0,Excel avanzado,2,1,0,7.0,Completa,Banca y finanzas,5180.0
+E0585,Ingeniería de Sistemas,2025,M,12.22,0,0.0,Avanzado,3,SQL;Python;Inglés avanzado;Scrum/Agile;Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0586,Ingeniería de Sistemas,2020,F,10.5,1,3.0,Básico,3,SQL;Power BI;Cloud (AWS/Azure);Gestión de proyectos;Ciberseguridad;Desarrollo web,3,1,1,6.0,Completa,Tecnología,5580.0
+E0587,Ingeniería Industrial,2024,M,10.9,3,13.0,Intermedio,1,Scrum/Agile;Comunicación efectiva,4,0,0,,,,
+E0588,Ingeniería Industrial,2022,M,15.05,1,3.0,Intermedio,1,Excel avanzado;Power BI;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,0.0,Completa,Sector público,4460.0
+E0589,Ingeniería Industrial,2025,F,12.68,1,2.0,Intermedio,2,Scrum/Agile;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,13.0,Completa,Banca y finanzas,3150.0
+E0590,Ingeniería Industrial,2020,M,12.22,1,6.0,Básico,1,Python;Excel avanzado;SAP;Lean Six Sigma;Comunicación efectiva,5,1,0,6.0,Completa,Consultoría,2830.0
+E0591,INGENIERIA INDUSTRIAL,2025,F,15.34,0,0.0,Avanzado,1,Inglés avanzado;Scrum/Agile;Desarrollo web,5,0,0,,,,
+E0592,Ingeniería Industrial,2025,M,14.84,1,4.0,Intermedio,2,Machine Learning;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,0,0,,,,
+E0593,Ingeniería Industrial,2020,M,13.23,2,9.0,Avanzado,1,SQL;Excel avanzado;Inglés avanzado,4,1,1,1.0,Completa,Consultoría,5540.0
+E0594,Ingeniería de Sistemas,2020,F,12.82,0,0.0,Básico,3,SQL;Python;Cloud (AWS/Azure);Desarrollo web,5,1,1,3.0,Completa,Minería,3650.0
+E0595,Ingeniería Industrial,2025,M,13.03,0,0.0,Básico,0,Comunicación efectiva,2,0,0,,,,
+E0596,Ingeniería Industrial,2021,M,13.5,0,0.0,Avanzado,3,Inglés avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,3.0,Completa,Banca y finanzas,3370.0
+E0597,Ingeniería de Sistemas,2023,F,15.28,1,4.0,Avanzado,2,Excel avanzado;Inglés avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0598,Ingeniería de Sistemas,2025,M,13.75,1,5.0,Intermedio,1,SQL;Python;Cloud (AWS/Azure);Machine Learning;Análisis de procesos (BPM),3,1,1,3.0,Completa,Banca y finanzas,5430.0
+E0599,Ingeniería de Sistemas,2023,F,14.14,0,0.0,Avanzado,2,SQL;Excel avanzado;Power BI;Inglés avanzado;Análisis de procesos (BPM),4,1,0,10.0,Completa,Tecnología,5220.0
+E0600,Ingeniería de Sistemas,2022,M,14.72,2,6.0,Intermedio,0,SQL;Scrum/Agile;Desarrollo web,5,1,1,3.0,Completa,Consultoría,5290.0
+E0601,Ingeniería Industrial,2023,F,11.68,2,5.0,Intermedio,2,Excel avanzado,2,1,0,5.0,Completa,Retail,3300.0
+E0602,Ingeniería de Sistemas,2020,M,14.18,1,3.0,Intermedio,2,Python;Power BI;Machine Learning;Desarrollo web,3,1,0,5.0,Completa,Retail,3750.0
+E0603,Ingeniería de Sistemas,2025,M,12.82,2,5.0,Intermedio,2,Python;Machine Learning;Scrum/Agile;Desarrollo web,3,0,0,,,,
+E0604,Ingeniería de Sistemas,2022,F,10.5,2,9.0,Básico,2,SQL;Cloud (AWS/Azure);Análisis de procesos (BPM);Ciberseguridad,3,1,0,11.0,Completa,Consultoría,2740.0
+E0605,Ingeniería de Sistemas,2021,F,10.5,0,0.0,Avanzado,3,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Scrum/Agile;Desarrollo web,4,1,0,10.0,Parcial,Manufactura,2020.0
+E0606,Ingeniería de Sistemas,2022,M,11.88,2,6.0,Básico,3,SQL;Python;Power BI;Scrum/Agile;Desarrollo web;Comunicación efectiva,5,1,1,2.0,Completa,Sector público,5590.0
+E0607,Ingeniería de Sistemas,2025,M,13.89,1,3.0,,2,SQL;Python;Scrum/Agile;Gestión de proyectos;Desarrollo web;Comunicación efectiva,4,1,0,7.0,Completa,Tecnología,3220.0
+E0608,Ingeniería Industrial,2020,M,,0,0.0,Intermedio,2,Scrum/Agile,3,1,0,8.0,Completa,Tecnología,3040.0
+E0609,Ingeniería de Sistemas,2025,F,13.44,2,5.0,Intermedio,1,SQL;Python;Lean Six Sigma;Análisis de procesos (BPM);Ciberseguridad,2,1,1,3.0,Completa,Manufactura,4870.0
+E0610,Ingeniería Industrial,2024,F,15.74,0,0.0,Intermedio,1,Python;Power BI;Scrum/Agile;Comunicación efectiva,3,1,1,4.0,Completa,Manufactura,4000.0
+E0611,Ingeniería de Sistemas,2025,M,11.55,1,3.0,Intermedio,1,SQL;Ciberseguridad,3,1,0,4.0,Completa,Minería,4270.0
+E0612,Ingeniería de Sistemas,2025,M,13.16,1,2.0,Avanzado,1,SQL;Power BI;Inglés avanzado;Scrum/Agile;Ciberseguridad;Desarrollo web;Comunicación efectiva,4,1,1,5.0,Completa,Consultoría,6470.0
+E0613,Ingeniería de Sistemas,2025,M,13.6,0,0.0,Básico,0,SQL;Python;Lean Six Sigma;Desarrollo web,4,0,0,,,,
+E0614,Ingeniería de Sistemas,2025,M,12.24,1,6.0,Intermedio,2,Python;Power BI;Gestión de proyectos;Ciberseguridad;Desarrollo web,3,1,0,6.0,Completa,Consultoría,4880.0
+E0615,Ingeniería Industrial,2021,M,13.24,1,3.0,Intermedio,4,Excel avanzado;Power BI;Análisis de procesos (BPM);Comunicación efectiva,5,1,0,8.0,Completa,Minería,2870.0
+E0616,Ingeniería de Sistemas,2024,F,11.12,3,14.0,Intermedio,1,Python;Power BI;Desarrollo web,3,1,0,15.0,Completa,Sector público,3480.0
+E0617,Ingeniería de Sistemas,2023,F,15.03,2,5.0,Intermedio,2,SQL;Excel avanzado;Gestión de proyectos;Ciberseguridad,3,1,1,3.0,Completa,Banca y finanzas,6540.0
+E0618,Ingeniería Industrial,2023,M,12.31,0,0.0,Avanzado,0,Excel avanzado;Inglés avanzado;Gestión de proyectos,4,0,0,,,,
+E0619,Ingeniería Industrial,2025,M,15.84,1,6.0,,2,Excel avanzado,4,1,0,9.0,Completa,Consultoría,2430.0
+E0620,Ingeniería Industrial,2025,F,13.16,2,5.0,Intermedio,1,SQL;Gestión de proyectos,5,1,0,11.0,Completa,Manufactura,3160.0
+E0621,Ingeniería de Sistemas,2024,M,14.54,2,4.0,Intermedio,3,SQL;Python;Scrum/Agile;Análisis de procesos (BPM),4,1,1,4.0,Completa,Tecnología,4350.0
+E0622,Ingeniería Industrial,2023,M,13.13,1,4.0,Básico,1,Excel avanzado;Lean Six Sigma,4,1,0,10.0,Completa,Tecnología,3040.0
+E0623,Ingeniería de Sistemas,2023,M,13.16,2,11.0,Básico,3,SQL;Python;Scrum/Agile;Desarrollo web;Comunicación efectiva,3,1,0,7.0,Completa,Tecnología,4340.0
+E0624,Ingeniería Industrial,2022,F,12.44,1,3.0,Básico,1,SQL;Excel avanzado;Cloud (AWS/Azure);Comunicación efectiva,4,1,1,2.0,Completa,Manufactura,5000.0
+E0625,INGENIERIA INDUSTRIAL,2022,M,13.35,1,3.0,Avanzado,2,SQL;Power BI;Inglés avanzado;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,4,1,0,7.0,Completa,Minería,4290.0
+E0626,Ingeniería Industrial,2022,F,13.61,4,24.0,Intermedio,2,Scrum/Agile;Lean Six Sigma;Comunicación efectiva,5,1,1,2.0,Completa,Manufactura,4690.0
+E0627,Ingeniería de Sistemas,2020,M,12.18,3,14.0,Básico,3,SQL;Gestión de proyectos;Desarrollo web,2,1,0,5.0,Completa,Consultoría,3630.0
+E0628,Ingeniería Industrial,2020,F,13.04,1,5.0,Avanzado,1,Inglés avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),3,0,0,,,,
+E0629,Ingeniería de Sistemas,2024,F,12.41,2,10.0,Avanzado,4,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Machine Learning;Análisis de procesos (BPM);Desarrollo web,4,1,1,6.0,Completa,Tecnología,3710.0
+E0630,Ingeniería de Sistemas,2023,M,16.19,0,0.0,Avanzado,1,Excel avanzado;Inglés avanzado;Machine Learning;Desarrollo web;Comunicación efectiva,1,1,0,13.0,Parcial,Consultoría,2490.0
+E0631,Ingeniería de Sistemas,2025,M,13.08,2,7.0,Básico,0,SQL;Python;Desarrollo web,4,1,0,5.0,Completa,Consultoría,3600.0
+E0632,Ingeniería de Sistemas,2024,M,15.21,1,3.0,Intermedio,2,SQL;Python;Power BI;Machine Learning;Desarrollo web,4,1,1,1.0,Completa,Consultoría,4670.0
+E0633,Ingeniería Industrial,2020,F,12.95,4,19.0,Avanzado,1,Excel avanzado;Power BI;Inglés avanzado;Gestión de proyectos;Comunicación efectiva,3,1,1,5.0,Completa,Consultoría,1070.0
+E0634,Ingeniería Industrial,2021,M,13.54,1,5.0,Intermedio,1,SQL;Gestión de proyectos;SAP;Lean Six Sigma,3,1,0,10.0,Completa,Sector público,4820.0
+E0635,Ingeniería Industrial,2021,M,11.48,0,0.0,Básico,4,SQL;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,2,1,0,10.0,Completa,Sector público,3240.0
+E0636,Ingeniería Industrial,2025,M,12.62,0,0.0,Intermedio,1,Excel avanzado;Lean Six Sigma,3,1,0,4.0,Completa,Minería,2580.0
+E0637,Ingeniería de Sistemas,2021,F,13.47,2,6.0,Avanzado,0,Inglés avanzado;Cloud (AWS/Azure);Machine Learning;Lean Six Sigma;Comunicación efectiva,3,1,1,3.0,Parcial,Banca y finanzas,1860.0
+E0638,Ingeniería de Sistemas,2023,F,15.26,2,8.0,Intermedio,3,SQL;Análisis de procesos (BPM);Desarrollo web,3,1,1,1.0,Completa,Tecnología,4670.0
+E0639,Ingeniería de Sistemas,2025,M,13.49,0,0.0,Intermedio,2,SQL;Python;Scrum/Agile,3,0,0,,,,
+E0640,Ingeniería de Sistemas,2025,M,,0,0.0,Avanzado,2,Inglés avanzado;Scrum/Agile;Gestión de proyectos;Desarrollo web,3,1,1,3.0,Completa,Manufactura,4220.0
+E0641,Ingeniería de Sistemas,2021,F,14.03,1,5.0,Básico,1,SQL;Python;Power BI;Scrum/Agile;Desarrollo web;Comunicación efectiva,3,1,1,4.0,Parcial,Tecnología,2230.0
+E0642,Ingeniería de Sistemas,2020,F,15.32,1,4.0,Intermedio,2,SQL;Python;Power BI;Gestión de proyectos;Comunicación efectiva,5,1,0,10.0,Completa,Tecnología,4290.0
+E0643,Ingeniería Industrial,2021,M,13.12,3,6.0,Básico,0,Excel avanzado,3,1,0,8.0,Completa,Sector público,2780.0
+E0644,Ingeniería Industrial,2020,F,16.31,2,9.0,Intermedio,3,Power BI;Comunicación efectiva,4,1,1,4.0,Completa,Tecnología,3280.0
+E0645,Ingeniería de Sistemas,2021,M,12.57,0,0.0,Básico,3,Python;Excel avanzado;Power BI;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0646,Ingeniería de Sistemas,2023,F,12.2,0,0.0,Intermedio,0,Python;Desarrollo web,3,1,0,5.0,Completa,Retail,4030.0
+E0647,Ingeniería Industrial,2025,F,11.63,0,0.0,Básico,4,Excel avanzado;Análisis de procesos (BPM),2,0,0,,,,
+E0648,Ingeniería Industrial,2023,M,16.23,1,4.0,Intermedio,0,Python;Excel avanzado;Power BI;Gestión de proyectos,2,1,1,2.0,Parcial,Tecnología,1700.0
+E0649,Ingeniería de Sistemas,2024,M,14.27,0,0.0,Intermedio,0,SQL;Análisis de procesos (BPM);Ciberseguridad;Comunicación efectiva,2,1,0,7.0,Completa,Retail,2900.0
+E0650,Ingeniería Industrial,2021,M,12.77,1,4.0,Básico,1,Python;Excel avanzado;Scrum/Agile;Comunicación efectiva,4,1,0,12.0,Completa,Minería,30800.0
+E0651,Ingeniería Industrial,2025,M,14.82,1,2.0,Intermedio,1,Excel avanzado;Gestión de proyectos,4,1,1,5.0,Completa,Banca y finanzas,840.0
+E0652,Ingeniería de Sistemas,2024,M,14.09,0,0.0,Avanzado,3,SQL;Inglés avanzado;Gestión de proyectos;Comunicación efectiva,2,1,1,6.0,Completa,Minería,5540.0
+E0653,Ingeniería de Sistemas,2025,M,15.76,0,0.0,Intermedio,2,SQL;Power BI;Scrum/Agile;Ciberseguridad;Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Tecnología,4950.0
+E0654,Ingeniería Industrial,2025,M,11.19,0,0.0,Básico,1,Excel avanzado;Lean Six Sigma;Desarrollo web;Comunicación efectiva,2,1,0,11.0,Parcial,Consultoría,1400.0
+E0655,Ingeniería de Sistemas,2022,M,,0,0.0,Intermedio,0,SQL;Excel avanzado;Cloud (AWS/Azure),3,1,0,14.0,Completa,Retail,3100.0
+E0656,Ingeniería Industrial,2020,M,12.6,1,2.0,Básico,5,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,4,0,0,,,,
+E0657,Ingeniería de Sistemas,2021,M,10.63,0,0.0,Intermedio,2,SQL;Scrum/Agile;Desarrollo web,3,0,0,,,,
+E0658,Ingeniería Industrial,2023,M,14.58,2,7.0,Avanzado,0,Inglés avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,2.0,Parcial,Manufactura,2620.0
+E0659,Ingeniería de Sistemas,2025,F,12.85,1,5.0,Intermedio,3,Python;Excel avanzado;Gestión de proyectos;Comunicación efectiva,5,1,1,3.0,Completa,Retail,3890.0
+E0660,Ingeniería Industrial,2022,M,14.16,2,4.0,Intermedio,3,Machine Learning;Lean Six Sigma;Análisis de procesos (BPM),4,1,1,2.0,Completa,Consultoría,3570.0
+E0661,Ingeniería Industrial,2024,M,16.27,0,0.0,Avanzado,2,Power BI;Inglés avanzado;Ciberseguridad,3,1,0,12.0,Completa,Tecnología,5250.0
+E0662,INGENIERIA INDUSTRIAL,2023,M,12.74,3,9.0,Avanzado,1,SQL;Python;Power BI;Inglés avanzado;Cloud (AWS/Azure);Desarrollo web,4,1,1,5.0,Completa,Retail,6360.0
+E0663,Ingeniería Industrial,2021,M,12.65,1,5.0,Intermedio,0,SQL;Excel avanzado;Lean Six Sigma,3,0,0,,,,
+E0664,Ingeniería Industrial,2022,F,13.35,2,9.0,Básico,2,SQL;Cloud (AWS/Azure);Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,2.0,Completa,Banca y finanzas,4820.0
+E0665,Ingeniería Industrial,2024,M,14.48,0,0.0,Intermedio,1,SQL;Comunicación efectiva,4,1,0,7.0,Completa,Consultoría,2590.0
+E0666,Ingeniería de Sistemas,2024,F,12.46,1,4.0,Avanzado,2,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Scrum/Agile;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,2,1,0,4.0,Completa,Banca y finanzas,4250.0
+E0667,Ingeniería de Sistemas,2023,M,12.38,1,5.0,Intermedio,3,SQL;Python;Excel avanzado;Scrum/Agile;Desarrollo web,4,1,0,13.0,Completa,Tecnología,3590.0
+E0668,Ingeniería de Sistemas,2021,M,14.57,1,4.0,Básico,0,SQL;Python;Excel avanzado;Power BI,3,1,1,6.0,Completa,Tecnología,3840.0
+E0669,Ingeniería Industrial,2024,M,13.69,0,0.0,Intermedio,1,SQL;Excel avanzado;Gestión de proyectos;Análisis de procesos (BPM),4,0,0,,,,
+E0670,Ingeniería Industrial,2021,M,10.54,1,4.0,Básico,1,Power BI;SAP;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,5.0,Completa,Tecnología,3100.0
+E0671,Ingeniería Industrial,2025,M,11.61,0,0.0,Avanzado,2,SQL;Inglés avanzado;SAP;Lean Six Sigma;Desarrollo web;Comunicación efectiva,4,1,0,6.0,Completa,Tecnología,4420.0
+E0672,Ingeniería de Sistemas,2021,M,15.15,1,5.0,Básico,2,SQL;Python;Excel avanzado;Power BI,3,1,1,3.0,Completa,Sector público,3620.0
+E0673,Ingeniería de Sistemas,2020,M,13.72,0,0.0,Intermedio,3,Python;Power BI;Scrum/Agile,4,1,0,6.0,Completa,Manufactura,3830.0
+E0674,Ingeniería de Sistemas,2023,M,12.21,0,0.0,Básico,1,SQL;Scrum/Agile;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,3,0,0,,,,
+E0675,Ingeniería de Sistemas,2023,M,12.98,0,0.0,Básico,3,SQL;Gestión de proyectos;Análisis de procesos (BPM);Desarrollo web;Comunicación efectiva,2,0,0,,,,
+E0676,Ingeniería Industrial,2023,F,13.22,2,10.0,Avanzado,1,Excel avanzado;Inglés avanzado;Scrum/Agile;Comunicación efectiva,1,0,0,,,,
+E0677,INGENIERIA INDUSTRIAL,2023,M,14.16,3,15.0,Intermedio,1,SQL;Python,3,1,1,5.0,Parcial,Consultoría,2050.0
+E0678,Ingeniería Industrial,2025,F,11.43,0,0.0,Básico,2,SQL;Python;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0679,Ingeniería Industrial,2023,M,12.11,2,6.0,Básico,3,Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,6.0,Parcial,Manufactura,1360.0
+E0680,Ingeniería Industrial,2023,M,13.55,1,4.0,Básico,0,Scrum/Agile;Comunicación efectiva,2,1,0,4.0,Completa,Sector público,2620.0
+E0681,Ingeniería Industrial,2023,M,13.07,2,5.0,Básico,1,Excel avanzado;Gestión de proyectos;Comunicación efectiva,3,1,1,6.0,Completa,Banca y finanzas,3330.0
+E0682,INGENIERIA INDUSTRIAL,2020,F,13.94,1,4.0,Intermedio,1,SQL;Scrum/Agile;SAP;Lean Six Sigma;Comunicación efectiva,4,1,1,0.0,Completa,Manufactura,5560.0
+E0683,Ingeniería Industrial,2023,M,11.6,1,2.0,Intermedio,2,SQL;Comunicación efectiva,2,1,1,6.0,Parcial,Minería,2710.0
+E0684,Ingeniería Industrial,2021,M,13.66,3,7.0,Básico,2,Excel avanzado;Comunicación efectiva,4,0,0,,,,
+E0685,Ingeniería de Sistemas,2024,F,14.62,1,5.0,Avanzado,2,SQL;Python;Power BI;Inglés avanzado;Cloud (AWS/Azure);Desarrollo web,3,1,1,5.0,Completa,Consultoría,5250.0
+E0686,Ingeniería Industrial,2020,F,13.83,0,0.0,Básico,3,SQL;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM),3,1,0,10.0,Completa,Manufactura,3610.0
+E0687,Ingeniería Industrial,2025,M,13.38,0,0.0,Intermedio,0,Excel avanzado;Gestión de proyectos;Lean Six Sigma;Comunicación efectiva,4,1,1,2.0,Completa,Tecnología,3790.0
+E0688,Ingeniería de Sistemas,2023,M,13.08,1,2.0,Básico,0,Gestión de proyectos,4,1,0,13.0,Completa,Manufactura,3560.0
+E0689,Ingeniería de Sistemas,2025,F,12.11,1,4.0,Intermedio,3,SQL;Excel avanzado;Scrum/Agile,3,1,1,1.0,Completa,Manufactura,5560.0
+E0690,Ingeniería Industrial,2023,F,13.11,0,0.0,Avanzado,3,SQL;Excel avanzado;Power BI;Inglés avanzado;Comunicación efectiva,3,1,1,0.0,Completa,Minería,3440.0
+E0691,Ingeniería Industrial,2020,M,14.84,3,16.0,Básico,1,Excel avanzado;Power BI;Lean Six Sigma,3,1,1,4.0,Completa,Sector público,3560.0
+E0692,Ingeniería de Sistemas,2025,M,13.05,1,5.0,Intermedio,0,SQL;Python;Lean Six Sigma,4,1,0,9.0,Completa,Consultoría,5090.0
+E0693,Ingeniería Industrial,2024,M,12.04,1,4.0,Avanzado,2,Inglés avanzado;Gestión de proyectos;Lean Six Sigma;Desarrollo web;Comunicación efectiva,2,1,0,11.0,Completa,Banca y finanzas,3080.0
+E0694,Ingeniería Industrial,2024,F,12.56,1,4.0,Básico,2,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,8.0,Completa,Sector público,2870.0
+E0695,Ingeniería de Sistemas,2023,F,13.46,0,0.0,Intermedio,2,SQL;Python;Análisis de procesos (BPM);Desarrollo web,3,1,0,5.0,Completa,Consultoría,3400.0
+E0696,Ingeniería Industrial,2024,F,12.71,1,4.0,Avanzado,1,Inglés avanzado;Machine Learning;Lean Six Sigma,3,1,0,4.0,Completa,Tecnología,4390.0
+E0697,Ingeniería de Sistemas,2025,M,13.83,1,2.0,Intermedio,1,SQL;Desarrollo web;Comunicación efectiva,2,0,0,,,,
+E0698,Ingeniería de Sistemas,2024,F,13.88,0,0.0,Intermedio,4,SQL;Scrum/Agile,2,1,1,6.0,Completa,Tecnología,41400.0
+E0699,Ingeniería de Sistemas,2022,F,14.36,1,3.0,Avanzado,2,SQL;Power BI;Inglés avanzado;Scrum/Agile;Desarrollo web;Comunicación efectiva,4,1,1,0.0,Completa,Tecnología,4840.0
+E0700,Ingeniería Industrial,2024,M,15.05,1,6.0,Avanzado,0,Excel avanzado;Inglés avanzado;Gestión de proyectos;Ciberseguridad,4,1,1,1.0,Completa,Manufactura,3150.0
+E0701,Ingeniería Industrial,2024,M,14.49,1,4.0,Intermedio,1,Excel avanzado,2,1,0,5.0,Completa,Banca y finanzas,3950.0
+E0702,Ingeniería Industrial,2025,M,11.99,3,13.0,Básico,2,Gestión de proyectos;SAP;Comunicación efectiva,4,1,1,0.0,Completa,Sector público,3270.0
+E0703,Ingeniería Industrial,2022,M,12.03,0,0.0,Básico,1,SQL;Excel avanzado;Gestión de proyectos,4,1,0,6.0,Completa,Manufactura,2860.0
+E0704,Ingeniería de Sistemas,2023,M,13.1,1,3.0,Avanzado,2,SQL;Python;Inglés avanzado;Cloud (AWS/Azure);Scrum/Agile;Ciberseguridad,4,1,1,0.0,Completa,Tecnología,5730.0
+E0705,Ingeniería Industrial,2025,M,12.61,0,0.0,Básico,1,Excel avanzado;Scrum/Agile;SAP;Lean Six Sigma,3,0,0,,,,
+E0706,Ingeniería de Sistemas,2023,F,11.72,1,6.0,Básico,4,SQL;Excel avanzado,3,0,0,,,,
+E0707,Ingeniería de Sistemas,2024,M,12.63,0,0.0,Intermedio,1,SQL;Python;Machine Learning;Desarrollo web,3,0,0,,,,
+E0708,Ingeniería de Sistemas,2023,M,12.58,0,0.0,Básico,4,Python;Excel avanzado;Power BI;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,0.0,Completa,Tecnología,4150.0
+E0709,Ingeniería Industrial,2021,M,12.33,1,5.0,Intermedio,4,Gestión de proyectos;Comunicación efectiva,3,0,0,,,,
+E0710,Ingeniería Industrial,2024,M,12.79,1,4.0,Avanzado,1,Inglés avanzado;Lean Six Sigma,3,1,1,5.0,Parcial,Manufactura,1660.0
+E0711,Ingeniería de Sistemas,2021,M,14.73,0,0.0,Intermedio,0,Excel avanzado,2,1,0,6.0,Completa,Minería,3270.0
+E0712,Ingeniería de Sistemas,2021,F,13.46,1,4.0,Intermedio,4,SQL;Python;Excel avanzado;Ciberseguridad;Desarrollo web,4,1,1,0.0,Completa,Retail,5290.0
+E0713,Ingeniería de Sistemas,2024,M,16.41,2,5.0,Avanzado,2,SQL;Python;Inglés avanzado;Cloud (AWS/Azure);Desarrollo web,4,1,1,3.0,Completa,Minería,4000.0
+E0714,Ingeniería de Sistemas,2024,F,13.42,2,6.0,Intermedio,3,SQL;Gestión de proyectos;Ciberseguridad;Desarrollo web;Comunicación efectiva,4,1,1,6.0,Completa,Retail,3820.0
+E0715,Ingeniería de Sistemas,2025,M,12.82,2,10.0,Avanzado,2,Inglés avanzado;Cloud (AWS/Azure);Ciberseguridad,3,1,1,1.0,Completa,Consultoría,3820.0
+E0716,Ingeniería Industrial,2022,F,13.21,2,6.0,Intermedio,0,SQL;Gestión de proyectos,5,1,1,3.0,Completa,Minería,3820.0
+E0717,Ingeniería de Sistemas,2020,F,13.53,0,0.0,Intermedio,0,SQL;Excel avanzado;Scrum/Agile;Desarrollo web;Comunicación efectiva,3,1,1,3.0,Completa,Tecnología,5600.0
+E0718,Ingeniería Industrial,2025,M,13.77,2,9.0,Básico,4,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,4.0,Parcial,Manufactura,1920.0
+E0719,Ingeniería de Sistemas,2021,M,15.9,2,11.0,Básico,2,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos;Análisis de procesos (BPM);Ciberseguridad;Desarrollo web;Comunicación efectiva,3,1,1,6.0,Completa,Manufactura,3000.0
+E0720,Ingeniería de Sistemas,2021,M,12.1,0,0.0,Básico,2,SQL;Python;Desarrollo web,4,1,0,9.0,Completa,Manufactura,3630.0
+E0721,Ingeniería Industrial,2022,F,14.32,1,5.0,Intermedio,2,SQL;Excel avanzado;Comunicación efectiva,5,1,1,0.0,Completa,Banca y finanzas,3540.0
+E0722,Ingeniería Industrial,2023,F,13.47,0,0.0,Básico,2,SAP;Comunicación efectiva,3,0,0,,,,
+E0723,Ingeniería Industrial,2025,M,11.16,1,4.0,Intermedio,2,Excel avanzado;Power BI;Scrum/Agile;Gestión de proyectos;Comunicación efectiva,5,1,1,1.0,Completa,Banca y finanzas,3940.0
+E0724,Ingeniería de Sistemas,2024,F,14.2,0,0.0,Intermedio,0,SQL;Python;Power BI,4,0,0,,,,
+E0725,Ingeniería Industrial,2024,F,14.85,1,6.0,Intermedio,1,SQL;Python;SAP;Comunicación efectiva,3,0,0,,,,
+E0726,Ingeniería Industrial,2021,M,12.09,4,11.0,Básico,0,SQL;Python;Gestión de proyectos;Ciberseguridad;Comunicación efectiva,3,1,0,11.0,Completa,Retail,2910.0
+E0727,Ingeniería Industrial,2022,F,13.19,1,4.0,Intermedio,5,SQL;Lean Six Sigma,4,1,1,5.0,Completa,Banca y finanzas,3930.0
+E0728,INGENIERIA INDUSTRIAL,2023,F,10.96,2,10.0,,3,SQL;Excel avanzado;Gestión de proyectos;SAP;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,4,1,0,4.0,Completa,Consultoría,2870.0
+E0729,Ingeniería Industrial,2021,M,11.56,0,0.0,Básico,1,Python;Power BI;Comunicación efectiva,2,1,0,14.0,Completa,Minería,2390.0
+E0730,Ingeniería Industrial,2022,M,14.56,2,11.0,Avanzado,1,Excel avanzado;Inglés avanzado;Gestión de proyectos,3,0,0,,,,
+E0731,Ingeniería Industrial,2022,M,12.59,0,0.0,Intermedio,2,SQL;Comunicación efectiva,4,0,0,,,,
+E0732,Ingeniería Industrial,2021,M,11.76,3,8.0,Básico,0,SQL;Excel avanzado;Comunicación efectiva,3,1,0,9.0,Completa,Sector público,3250.0
+E0733,Ingeniería Industrial,2023,M,13.5,0,0.0,Intermedio,1,Comunicación efectiva,5,1,1,1.0,Completa,Consultoría,3210.0
+E0734,Ingeniería Industrial,2024,F,,0,0.0,Intermedio,2,SQL;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,4,0,0,,,,
+E0735,Ingeniería Industrial,2020,M,12.59,2,4.0,Intermedio,1,Scrum/Agile;Análisis de procesos (BPM),3,1,1,0.0,Completa,Manufactura,3290.0
+E0736,Ingeniería de Sistemas,2023,M,14.16,1,2.0,Básico,0,SQL;Python;Excel avanzado;Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos;Desarrollo web,4,1,0,14.0,Completa,Retail,4310.0
+E0737,Ingeniería Industrial,2024,M,11.69,1,3.0,Avanzado,5,SQL;Inglés avanzado;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,2.0,Completa,Retail,3790.0
+E0738,Ingeniería Industrial,2024,M,12.02,2,10.0,Básico,2,,4,0,0,,,,
+E0739,Ingeniería Industrial,2025,M,13.4,2,11.0,Avanzado,3,SQL;Excel avanzado;Inglés avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM),2,1,1,5.0,Parcial,Retail,2530.0
+E0740,Ingeniería Industrial,2023,F,14.46,0,0.0,Intermedio,1,Excel avanzado;Scrum/Agile;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,11.0,Completa,Consultoría,4240.0
+E0741,Ingeniería Industrial,2025,F,14.81,1,2.0,Avanzado,2,Excel avanzado;Inglés avanzado;Gestión de proyectos,4,1,0,13.0,Completa,Manufactura,4400.0
+E0742,Ingeniería Industrial,2021,F,12.34,2,8.0,Intermedio,0,Excel avanzado;Lean Six Sigma;Análisis de procesos (BPM),5,1,0,7.0,Completa,Manufactura,3620.0
+E0743,Ingeniería de Sistemas,2022,M,14.42,2,11.0,Avanzado,1,SQL;Inglés avanzado;Scrum/Agile;Ciberseguridad,3,1,1,6.0,Completa,Banca y finanzas,3520.0
+E0744,Ingeniería Industrial,2021,F,12.18,1,5.0,Básico,2,Python;Excel avanzado;Scrum/Agile;Análisis de procesos (BPM),3,1,0,4.0,Completa,Minería,3390.0
+E0745,Ingeniería Industrial,2023,M,15.57,2,6.0,Avanzado,1,Inglés avanzado;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,5.0,Completa,Banca y finanzas,4270.0
+E0746,Ingeniería Industrial,2022,F,11.73,1,2.0,Avanzado,2,Power BI;Inglés avanzado;SAP;Lean Six Sigma;Análisis de procesos (BPM),3,1,0,9.0,Completa,Consultoría,3600.0
+E0747,Ingeniería Industrial,2021,M,14.93,2,11.0,Intermedio,3,Power BI;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,1,1,6.0,Completa,Manufactura,5030.0
+E0748,Ingeniería Industrial,2024,M,12.35,1,5.0,Intermedio,2,Python;Scrum/Agile;SAP,4,1,1,4.0,Completa,Banca y finanzas,3730.0
+E0749,Ingeniería de Sistemas,2022,F,15.82,0,0.0,Intermedio,1,SQL;Scrum/Agile;Desarrollo web,3,1,1,6.0,Completa,Tecnología,3750.0
+E0750,Ingeniería de Sistemas,2022,F,13.97,0,0.0,Intermedio,3,SQL;Python;Gestión de proyectos;Comunicación efectiva,2,1,1,4.0,Completa,Banca y finanzas,5190.0
+E0751,Ingeniería Industrial,2021,F,11.88,0,0.0,Avanzado,0,Excel avanzado;Inglés avanzado;Machine Learning;Gestión de proyectos;SAP;Análisis de procesos (BPM);Ciberseguridad;Comunicación efectiva,2,1,0,13.0,Completa,Minería,3890.0
+E0752,Ingeniería Industrial,2023,M,12.52,2,5.0,Básico,4,Gestión de proyectos;Análisis de procesos (BPM),3,0,0,,,,
+E0753,Ingeniería Industrial,2022,F,14.22,1,5.0,Básico,1,SQL;Scrum/Agile;Análisis de procesos (BPM),2,1,1,5.0,Completa,Tecnología,2840.0
+E0754,Ingeniería Industrial,2022,M,14.57,1,4.0,Avanzado,0,Inglés avanzado,3,1,0,7.0,Completa,Banca y finanzas,2940.0
+E0755,Ingeniería de Sistemas,2021,M,13.11,1,4.0,Intermedio,2,SQL;Power BI;Machine Learning;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,2,0,0,,,,
+E0756,Ingeniería Industrial,2024,M,13.26,1,6.0,Avanzado,0,Inglés avanzado;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,5,0,0,,,,
+E0757,Ingeniería Industrial,2025,M,14.19,2,11.0,Intermedio,1,Power BI;Gestión de proyectos;Comunicación efectiva,5,1,0,7.0,Completa,Banca y finanzas,2730.0
+E0758,Ingeniería de Sistemas,2023,M,13.37,0,0.0,Intermedio,1,SQL;Python;Desarrollo web;Comunicación efectiva,2,1,0,4.0,Completa,Consultoría,2640.0
+E0759,Ingeniería Industrial,2024,M,11.52,2,9.0,Básico,0,Lean Six Sigma;Comunicación efectiva,4,1,0,8.0,Completa,Consultoría,2980.0
+E0760,Ingeniería Industrial,2025,F,12.14,0,0.0,Intermedio,2,SQL;Excel avanzado;Análisis de procesos (BPM),3,1,0,8.0,Completa,Sector público,29300.0
+E0761,Ingeniería de Sistemas,2025,M,13.51,0,0.0,Básico,3,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos,3,0,0,,,,
+E0762,Ingeniería Industrial,2024,F,14.78,2,12.0,Avanzado,3,Excel avanzado;Inglés avanzado;Machine Learning;Análisis de procesos (BPM);Comunicación efectiva,5,1,1,3.0,Completa,Banca y finanzas,5540.0
+E0763,Ingeniería Industrial,2025,M,15.3,2,9.0,Intermedio,2,Comunicación efectiva,3,1,0,10.0,Completa,Tecnología,3100.0
+E0764,Ingeniería Industrial,2025,M,14.21,0,0.0,Intermedio,2,Excel avanzado;Gestión de proyectos,3,1,0,9.0,Completa,Minería,4160.0
+E0765,Ingeniería de Sistemas,2024,M,13.57,0,0.0,Intermedio,2,SQL;Análisis de procesos (BPM);Desarrollo web,3,1,0,9.0,Completa,Tecnología,3540.0
+E0766,Ingeniería Industrial,2023,M,14.17,1,5.0,Básico,1,Lean Six Sigma,4,1,0,12.0,Parcial,Tecnología,1620.0
+E0767,Ingeniería Industrial,2020,F,12.33,1,6.0,Intermedio,1,Gestión de proyectos;SAP,1,1,0,12.0,Completa,Manufactura,2870.0
+E0768,Ingeniería Industrial,2020,M,13.0,2,5.0,Básico,3,Excel avanzado;Comunicación efectiva,3,1,1,6.0,Completa,Banca y finanzas,3440.0
+E0769,Ingeniería Industrial,2023,M,12.13,1,2.0,Intermedio,3,Python;Excel avanzado;Machine Learning;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0770,Ingeniería de Sistemas,2023,M,11.58,1,5.0,Avanzado,2,SQL;Excel avanzado;Inglés avanzado;Lean Six Sigma;Desarrollo web,3,1,1,2.0,Parcial,Minería,2030.0
+E0771,Ingeniería Industrial,2022,M,13.63,1,2.0,Avanzado,1,SQL;Excel avanzado;Inglés avanzado;SAP;Análisis de procesos (BPM);Ciberseguridad,4,1,1,5.0,Completa,Retail,4330.0
+E0772,Ingeniería de Sistemas,2023,F,13.44,2,5.0,Básico,0,SQL;Excel avanzado;Gestión de proyectos;SAP,4,1,0,8.0,Completa,Banca y finanzas,2630.0
+E0773,Ingeniería de Sistemas,2023,F,14.09,2,11.0,Intermedio,2,SQL;Python;Excel avanzado;SAP;Análisis de procesos (BPM);Comunicación efectiva,2,0,0,,,,
+E0774,Ingeniería de Sistemas,2025,F,13.91,1,5.0,Intermedio,0,Python;Excel avanzado,5,1,0,14.0,Parcial,Manufactura,1640.0
+E0775,Ingeniería Industrial,2020,M,13.52,1,6.0,Intermedio,2,Scrum/Agile;SAP;Lean Six Sigma;Comunicación efectiva,2,1,0,11.0,Parcial,Tecnología,1770.0
+E0776,Ingeniería de Sistemas,2021,F,13.92,0,0.0,Básico,2,SQL;Python;Scrum/Agile;Desarrollo web,5,0,0,,,,
+E0777,Ingeniería de Sistemas,2024,M,13.14,1,3.0,Intermedio,1,Excel avanzado;Power BI;Gestión de proyectos;Comunicación efectiva,4,1,1,3.0,Completa,Manufactura,4810.0
+E0778,Ingeniería Industrial,2025,M,13.74,2,11.0,Intermedio,2,SQL;Scrum/Agile,3,0,0,,,,
+E0779,Ingeniería de Sistemas,2025,F,12.26,3,10.0,Avanzado,3,SQL;Python;Power BI;Inglés avanzado;Gestión de proyectos;Comunicación efectiva,3,1,1,5.0,Completa,Tecnología,6290.0
+E0780,Ingeniería de Sistemas,2025,M,13.68,0,0.0,Intermedio,2,SQL;Python;Scrum/Agile;Ciberseguridad;Desarrollo web;Comunicación efectiva,3,1,0,12.0,Completa,Minería,5510.0
+E0781,Ingeniería Industrial,2025,M,14.07,0,0.0,Avanzado,2,Inglés avanzado;Lean Six Sigma;Comunicación efectiva,4,1,0,13.0,Completa,Consultoría,3660.0
+E0782,Ingeniería de Sistemas,2022,F,12.33,4,19.0,Básico,1,SQL;Excel avanzado;Cloud (AWS/Azure);Machine Learning;Análisis de procesos (BPM);Desarrollo web,3,1,1,3.0,Completa,Tecnología,3860.0
+E0783,Ingeniería Industrial,2022,F,13.27,1,6.0,Básico,1,Lean Six Sigma,3,1,1,1.0,Completa,Manufactura,3560.0
+E0784,Ingeniería de Sistemas,2022,F,12.39,0,0.0,,0,SQL;Python;Cloud (AWS/Azure);Machine Learning;Análisis de procesos (BPM),3,1,1,6.0,Completa,Sector público,4170.0
+E0785,Ingeniería de Sistemas,2024,F,12.52,1,6.0,Avanzado,0,SQL;Inglés avanzado;Scrum/Agile,2,1,1,2.0,Completa,Banca y finanzas,3280.0
+E0786,Ingeniería Industrial,2025,M,11.74,2,9.0,Básico,2,Gestión de proyectos;Comunicación efectiva,3,1,0,7.0,Completa,Consultoría,3270.0
+E0787,Ingeniería de Sistemas,2022,M,14.85,3,14.0,Intermedio,0,SQL;Análisis de procesos (BPM),2,0,0,,,,
+E0788,Ingeniería Industrial,2023,F,14.59,1,6.0,Básico,3,Excel avanzado;Gestión de proyectos;Comunicación efectiva,3,0,0,,,,
+E0789,Ingeniería de Sistemas,2022,M,13.9,0,0.0,Intermedio,3,SQL;Power BI;Scrum/Agile,4,1,1,1.0,Completa,Tecnología,3770.0
+E0790,Ingeniería de Sistemas,2021,F,15.76,2,10.0,Avanzado,2,SQL;Python;Inglés avanzado;Cloud (AWS/Azure);Scrum/Agile;Gestión de proyectos,4,1,1,1.0,Completa,Banca y finanzas,4630.0
+E0791,Ingeniería Industrial,2021,M,12.95,0,0.0,Básico,2,SQL;Excel avanzado;Power BI;Machine Learning;Comunicación efectiva,5,1,0,12.0,Completa,Sector público,3160.0
+E0792,ing. sistemas ,2020,M,17.14,2,10.0,Intermedio,2,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,1,1,1,1.0,Completa,Minería,3850.0
+E0793,Ingeniería Industrial,2025,M,12.9,3,17.0,Básico,0,Python;Excel avanzado;Power BI;Gestión de proyectos;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,4.0,Completa,Tecnología,4870.0
+E0794,Ingeniería Industrial,2022,F,13.53,1,5.0,Básico,1,Excel avanzado;Gestión de proyectos;Lean Six Sigma;Análisis de procesos (BPM);Comunicación efectiva,3,0,0,,,,
+E0795,Ingeniería Industrial,2025,M,12.68,1,2.0,Avanzado,1,Excel avanzado;Power BI;Inglés avanzado,4,1,1,0.0,Completa,Retail,4070.0
+E0796,Ingeniería Industrial,2024,M,13.68,1,3.0,Intermedio,1,Machine Learning;Lean Six Sigma;Análisis de procesos (BPM),4,0,0,,,,
+E0797,Ingeniería Industrial,2021,F,14.29,1,6.0,Básico,0,Excel avanzado;SAP;Ciberseguridad,3,1,0,11.0,Completa,Tecnología,3670.0
+E0798,Ingeniería Industrial,2021,F,13.05,3,18.0,Intermedio,2,Excel avanzado;Análisis de procesos (BPM);Comunicación efectiva,4,1,1,0.0,Parcial,Banca y finanzas,1730.0
+E0799,Ingeniería de Sistemas,2025,F,15.51,3,18.0,Básico,1,Python;Excel avanzado;Power BI;Cloud (AWS/Azure);Machine Learning,3,1,1,5.0,Completa,Sector público,3760.0
+E0800,Ingeniería de Sistemas,2022,M,13.51,0,0.0,Básico,2,SQL;Python;Gestión de proyectos;Comunicación efectiva,4,0,0,,,,
+E0697,Ingeniería de Sistemas,2025,M,13.83,1,2.0,Intermedio,1,SQL;Desarrollo web;Comunicación efectiva,2,0,0,,,,
+E0668,Ingeniería de Sistemas,2021,M,14.57,1,4.0,Básico,0,SQL;Python;Excel avanzado;Power BI,3,1,1,6.0,Completa,Tecnología,3840.0
+E0064,Ingeniería de Sistemas,2023,F,11.33,0,0.0,Intermedio,0,SQL;Python;Cloud (AWS/Azure);Desarrollo web,3,1,1,0.0,Completa,Banca y finanzas,3010.0
+E0534,Ingeniería de Sistemas,2025,M,14.68,2,11.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Machine Learning;Gestión de proyectos,5,1,0,9.0,Completa,Manufactura,5500.0
+E0067,Ingeniería de Sistemas,2025,M,12.23,1,4.0,Básico,2,SQL;Python;Power BI;Cloud (AWS/Azure);Desarrollo web;Comunicación efectiva,3,1,1,6.0,Completa,Consultoría,4270.0
+E0622,Ingeniería Industrial,2023,M,13.13,1,4.0,Básico,1,Excel avanzado;Lean Six Sigma,4,1,0,10.0,Completa,Tecnología,3040.0
+E0347,Ingeniería de Sistemas,2024,F,13.84,1,3.0,Avanzado,2,SQL;Python;Inglés avanzado;Análisis de procesos (BPM),2,1,1,5.0,Completa,Consultoría,4850.0
+E0491,Ingeniería de Sistemas,2023,M,12.98,2,10.0,Intermedio,1,SQL;Python;Excel avanzado;Ciberseguridad;Comunicación efectiva,3,1,1,6.0,Completa,Consultoría,3290.0
+E0761,Ingeniería de Sistemas,2025,M,13.51,0,0.0,Básico,3,SQL;Python;Excel avanzado;Scrum/Agile;Gestión de proyectos,3,0,0,,,,
+E0457,Ingeniería de Sistemas,2024,M,15.44,0,0.0,Avanzado,1,SQL;Excel avanzado;Inglés avanzado;Cloud (AWS/Azure);Gestión de proyectos;Desarrollo web,3,1,1,3.0,Parcial,Banca y finanzas,3330.0
+E0066,Ingeniería de Sistemas,2025,M,14.96,1,4.0,Avanzado,0,SQL;Excel avanzado;Inglés avanzado;Scrum/Agile;Desarrollo web,2,1,1,0.0,Completa,Tecnología,5190.0
+E0287,Ingeniería Industrial,2024,F,12.77,0,0.0,Intermedio,0,Scrum/Agile;Comunicación efectiva,4,1,0,4.0,Completa,Minería,3650.0
+E0636,Ingeniería Industrial,2025,M,12.62,0,0.0,Intermedio,1,Excel avanzado;Lean Six Sigma,3,1,0,4.0,Completa,Minería,2580.0
+E0068,Ingeniería Industrial,2024,F,12.38,2,9.0,Básico,1,Python;Excel avanzado,3,1,1,0.0,Completa,Manufactura,4020.0
+E0328,Ingeniería Industrial,2024,M,13.86,1,3.0,Básico,2,Excel avanzado;Análisis de procesos (BPM),3,1,1,4.0,Completa,Manufactura,3030.0
+E0396,Ingeniería Industrial,2021,M,14.71,2,10.0,Avanzado,0,SQL;Python;Excel avanzado;Power BI;Inglés avanzado;Gestión de proyectos;SAP;Análisis de procesos (BPM);Comunicación efectiva,3,1,0,15.0,Completa,Banca y finanzas,4110.0

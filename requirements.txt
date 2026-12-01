@@ -1,0 +1,9 @@
+# Sistema Multiagente - Seguimiento de Empleabilidad de Egresados (Grupo 7)
+# Probado con Python 3.11 - 3.13
+ag2[openai]==0.9.10      # AutoGen (API clásica: ConversableAgent, AssistantAgent, UserProxyAgent, GroupChat)
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+joblib>=1.3
