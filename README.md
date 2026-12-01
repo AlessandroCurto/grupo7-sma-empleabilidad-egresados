@@ -111,6 +111,8 @@ Para usar datos reales basta con pasar CSV con las mismas columnas (`--egresados
    ```bash
    pip install -r requirements.txt
    ```
+**Alternativa: Jupyter Notebook.** `PC4_Grupo7_SMA_Empleabilidad.ipynb` contiene el mismo código dividido por secciones, con explicaciones y las salidas ya ejecutadas (conversación entre agentes, tablas y figuras). Ábrelo en Jupyter, VS Code o Google Colab y usa *Run All*; en Colab, quita el `#` de la celda de instalación.
+
 4. **Ejecutar sin LLM** (funciona sin internet ni API key):
    ```bash
    python main.py --modo offline
@@ -141,6 +143,7 @@ Para usar datos reales basta con pasar CSV con las mismas columnas (`--egresados
 ```
 pc4_grupo7/
 ├── main.py              # todo el sistema (único archivo de código)
+├── PC4_Grupo7_SMA_Empleabilidad.ipynb  # mismo sistema en Jupyter, con salidas
 ├── README.md
 ├── requirements.txt
 ├── datos/               # se crea al ejecutar
